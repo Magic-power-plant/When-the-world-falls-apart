@@ -1,0 +1,45 @@
+{
+  "type": "tconstruct:casting_table",
+  "recipes": [
+    {
+      "cast": {"tag": "tconstruct:casts/multi_use/ingot"},
+      "castConsumed": false,
+      "coolingTime": 200,
+      "fluid": {"amount": 90, "fluid": "wtwfacore:motlen_burn_sun"},
+      "result": "wtwfacore:burn_sun_ingot"
+    },
+    {
+      "cast": {"tag": "tconstruct:casts/single_use/ingot"},
+      "castConsumed": true,
+      "coolingTime": 200,
+      "fluid": {"amount": 90, "fluid": "wtwfacore:motlen_burn_sun"},
+      "result": "wtwfacore:burn_sun_ingot"
+    },
+    {
+      "cast": {"item": "tconstruct:seared_melter"},
+      "castConsumed": true,
+      "coolingTime": 200,
+      "fluid": {"amount": 900, "fluid": "wtwfacore:motlen_burn_sun"},
+      "result": "tconstruct:smeltery_controller"
+    },
+    {
+      "coolingTime": 200,
+      "fluid": {"amount": 180, "fluid": "wtwfacore:alloy_catalytic_intermediate"},
+      "result": "wtwfacore:stable_alloy_casting_block"
+    },
+    {
+      "cast": {"item": "wtwfacore:calibrated_alloy_core"},
+      "castConsumed": true,
+      "coolingTime": 200,
+      "fluid": {"amount": 60, "fluid": "embers_extended:molten_debris"},
+      "result": "minecraft:netherite_ingot"
+    },
+    {
+      "cast": {"item": "wtwfacore:calibrated_alloy_core"},
+      "castConsumed": true,
+      "coolingTime": 200,
+      "fluid": {"amount": 60, "fluid": "tconstruct:molten_debris"},
+      "result": "minecraft:netherite_ingot"
+    }
+  ]
+}

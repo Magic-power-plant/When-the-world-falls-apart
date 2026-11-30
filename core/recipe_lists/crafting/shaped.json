@@ -1,0 +1,704 @@
+{
+  "type": "minecraft:shaped",
+  "recipes": [
+    {
+      "output": "minecraft:crafting_table",
+      "pattern": ["pp ", "ll ", "   "],
+      "key": {"p": "#minecraft:planks", "l": "#minecraft:logs"}
+    },
+    {
+      "output": "wtwfacore:fliny_hammer",
+      "pattern": [" fs", " sf", "s  "],
+      "key": {"f": "minecraft:flint", "s": "#forge:rods/wooden"}
+    },
+    {
+      "output": "2x wtwfacore:stone_iron_rod",
+      "pattern": ["  s", " ts", "  s"],
+      "key": {"s": "wtwfacore:stone_iron_ingot", "t": "embers:tinker_hammer"},
+      "keep": "embers:tinker_hammer"
+    },
+    {
+      "output": "2x wtwfacore:simple_basic_component",
+      "pattern": ["srs", "rpr", "srs"],
+      "key": {
+        "r": "wtwfacore:stone_iron_rod",
+        "p": "wtwfacore:caminite_stoneiron_combine_plate",
+        "s": "wtwfacore:stone_iron_plate"
+      }
+    },
+    {
+      "output": "wtwfacore:caminite_machine_frame",
+      "pattern": ["qcq", "bfb", "ada"],
+      "key": {
+        "c": "wtwfacore:caminite_stoneiron_combine_plate",
+        "b": "wtwfacore:stone_iron_rod",
+        "f": "wtwfacore:simple_basic_component",
+        "q": "minecraft:cobblestone",
+        "a": "embers:caminite_bricks",
+        "d": "wtwfacore:stone_iron_plate"
+      }
+    },
+    {
+      "output": "embers:mechanical_core",
+      "pattern": ["sgs", "lfl", "s s"],
+      "key": {
+        "g": "wtwfacore:caminite_machine_frame",
+        "s": "wtwfacore:stone_iron_plate",
+        "l": "thermal:lead_plate",
+        "f": "wtwfacore:caminite_stoneiron_combine_plate"
+      }
+    },
+    {
+      "output": "embers:ember_bore",
+      "pattern": ["eme", "fcf", "bsb"],
+      "key": {
+        "e": "thermal:copper_plate",
+        "m": "embers:mechanical_core",
+        "f": "wtwfacore:stone_iron_plate",
+        "c": "wtwfacore:simple_basic_component",
+        "s": "wtwfacore:stone_iron_rod",
+        "b": "embers:caminite_bricks"
+      }
+    },
+    {
+      "output": "2x wtwfacore:copper_rod",
+      "pattern": ["  s", " ts", "  s"],
+      "key": {"s": "minecraft:copper_ingot", "t": "embers:tinker_hammer"},
+      "keep": "embers:tinker_hammer"
+    },
+    {
+      "output": "embers:ember_activator",
+      "pattern": ["ece", "fmf", " b "],
+      "key": {
+        "e": "thermal:copper_plate",
+        "c": "wtwfacore:copper_rod",
+        "f": "wtwfacore:stone_iron_plate",
+        "m": "wtwfacore:caminite_machine_frame",
+        "b": "wtwfacore:simple_basic_component"
+      }
+    },
+    {
+      "output": "minecraft:hopper",
+      "pattern": ["bpb", "ici", " i "],
+      "key": {
+        "i": "wtwfacore:stone_iron_ingot",
+        "p": "wtwfacore:stone_iron_plate",
+        "c": "wtwfacore:simple_basic_component",
+        "b": "wtwfacore:stone_iron_block"
+      }
+    },
+    {
+      "output": "embers:melter",
+      "pattern": ["eme", "cfc", "aba"],
+      "key": {
+        "e": "thermal:copper_plate",
+        "m": "wtwfacore:caminite_stoneiron_combine_plate",
+        "c": "embers:caminite_bricks",
+        "f": "wtwfacore:caminite_machine_frame",
+        "a": "wtwfacore:stone_iron_plate",
+        "b": "wtwfacore:simple_basic_component"
+      }
+    },
+    {
+      "output": "8x embers:fluid_pipe",
+      "pattern": [" c ", "aba", " c "],
+      "key": {
+        "a": "wtwfacore:stone_iron_ingot",
+        "c": "wtwfacore:stone_iron_plate",
+        "b": "wtwfacore:simple_basic_component"
+      }
+    },
+    {
+      "output": "8x embers:item_pipe",
+      "pattern": [" c ", "aba", " c "],
+      "key": {"a": "minecraft:copper_ingot", "c": "thermal:copper_plate", "b": "wtwfacore:simple_basic_component"}
+    },
+    {
+      "output": "embers:fluid_extractor",
+      "pattern": [" a ", "cfc", " a "],
+      "key": {"a": "minecraft:redstone", "c": "embers:fluid_pipe", "f": "wtwfacore:simple_basic_component"}
+    },
+    {
+      "output": "embers:item_extractor",
+      "pattern": [" a ", "cfc", " a "],
+      "key": {"a": "minecraft:redstone", "c": "embers:item_pipe", "f": "wtwfacore:simple_basic_component"}
+    },
+    {
+      "output": "2x embers:fluid_vessel",
+      "pattern": ["a a", "bcb", "ada"],
+      "key": {
+        "a": "embers:caminite_brick",
+        "b": "wtwfacore:stone_iron_plate",
+        "c": "wtwfacore:caminite_machine_frame",
+        "d": "wtwfacore:stone_iron_ingot"
+      }
+    },
+    {
+      "output": "embers:stamper",
+      "pattern": ["aba", "aca", " c "],
+      "key": {
+        "a": "embers:caminite_brick",
+        "b": "wtwfacore:caminite_machine_frame",
+        "c": "wtwfacore:stone_iron_block"
+      }
+    },
+    {
+      "output": "embers:tinker_hammer",
+      "pattern": ["aba", " c ", " c "],
+      "key": {"a": "wtwfacore:stone_iron_ingot", "b": "thermal:lead_ingot", "c": "#forge:rods/wooden"}
+    },
+    {
+      "output": "embers:tinker_lens",
+      "pattern": ["abc", "deb", "abc"],
+      "key": {
+        "a": "wtwfacore:stone_iron_ingot",
+        "b": "thermal:lead_nugget",
+        "c": "#forge:glass",
+        "d": "thermal:lead_plate",
+        "e": "wtwfacore:simple_basic_component"
+      }
+    },
+    {
+      "output": "embers:atmospheric_gauge",
+      "pattern": [" a ", "bcb", "bdb"],
+      "key": {
+        "a": "minecraft:redstone",
+        "b": "thermal:copper_plate",
+        "c": "wtwfacore:simple_basic_component",
+        "d": "wtwfacore:stone_iron_ingot"
+      }
+    },
+    {
+      "output": "embers:ember_dial",
+      "pattern": [" a ", " b ", "   "],
+      "key": {"a": "wtwfacore:simple_basic_component", "b": "thermal:copper_plate"}
+    },
+    {
+      "output": "embers:item_dial",
+      "pattern": [" a ", " b ", "   "],
+      "key": {"a": "wtwfacore:simple_basic_component", "b": "thermal:lead_plate"}
+    },
+    {
+      "output": "embers:fluid_dial",
+      "pattern": [" a ", " b ", "   "],
+      "key": {"a": "wtwfacore:simple_basic_component", "b": "wtwfacore:stone_iron_plate"}
+    },
+    {
+      "output": "embers:stamp_base",
+      "pattern": ["   ", "aba", "cdc"],
+      "key": {
+        "a": "wtwfacore:stone_iron_plate",
+        "b": "wtwfacore:caminite_machine_frame",
+        "c": "embers:caminite_brick",
+        "d": "wtwfacore:stone_iron_block"
+      }
+    },
+    {
+      "output": "5x embers:ember_emitter",
+      "pattern": [" a ", " b ", "cdc"],
+      "key": {
+        "a": "minecraft:lightning_rod",
+        "b": "wtwfacore:caminite_machine_frame",
+        "c": "wtwfacore:stone_iron_plate",
+        "d": "wtwfacore:simple_basic_component"
+      }
+    },
+    {
+      "output": "5x embers:ember_receiver",
+      "pattern": ["   ", "aba", "cdc"],
+      "key": {
+        "a": "wtwfacore:stone_iron_plate",
+        "b": "wtwfacore:caminite_machine_frame",
+        "c": "thermal:copper_plate",
+        "d": "wtwfacore:simple_basic_component"
+      }
+    },
+    {
+      "output": "2x embers:bin",
+      "pattern": ["a a", "aba", "ccc"],
+      "key": {"a": "thermal:lead_ingot", "b": "wtwfacore:caminite_machine_frame", "c": "thermal:lead_plate"}
+    },
+    {
+      "output": "embers:clockwork_attenuator",
+      "pattern": [" a ", " b ", "   "],
+      "key": {"a": "wtwfacore:simple_basic_component", "b": "thermal:silver_plate"}
+    },
+    {
+      "output": "embers:ember_siphon",
+      "pattern": ["aba", " c ", "ddd"],
+      "key": {
+        "a": "embers:caminite_brick",
+        "b": "thermal:copper_plate",
+        "c": "wtwfacore:caminite_machine_frame",
+        "d": "embers:caminite_plate"
+      }
+    },
+    {
+      "output": "embers:mechanical_pump",
+      "pattern": ["aba", "cdc", "e e"],
+      "key": {
+        "a": "embers:fluid_pipe",
+        "b": "embers:fluid_extractor",
+        "c": "wtwfacore:stone_iron_plate",
+        "d": "wtwfacore:caminite_machine_frame",
+        "e": "embers:caminite_plate"
+      }
+    },
+    {
+      "output": "embers:mini_boiler",
+      "pattern": ["aba", "cdb", "aba"],
+      "key": {
+        "a": "wtwfacore:stone_iron_plate",
+        "b": "wtwfacore:stone_iron_block",
+        "c": "thermal:steel_block",
+        "d": "wtwfacore:caminite_machine_frame"
+      }
+    },
+    {
+      "output": "minecraft:furnace",
+      "pattern": ["aba", "cdc", "aba"],
+      "key": {
+        "a": "minecraft:cobblestone",
+        "b": "thermal:iron_plate",
+        "c": "#forge:rods/iron",
+        "d": "wtwfacore:caminite_machine_frame"
+      }
+    },
+    {
+      "output": "minecraft:chest",
+      "pattern": ["aaa", "bcb", "aaa"],
+      "key": {"a": "#minecraft:planks", "b": "#forge:rods/wooden", "c": "embers:bin"}
+    },
+    {
+      "output": "2x minecraft:barrel",
+      "pattern": ["aba", "aca", "aba"],
+      "key": {"a": "#minecraft:planks", "b": "#minecraft:wooden_slabs", "c": "minecraft:chest"}
+    },
+    {
+      "output": "embers:hearth_coil",
+      "pattern": ["aaa", "bcb", "ded"],
+      "key": {
+        "a": "thermal:copper_plate",
+        "b": "thermal:iron_plate",
+        "c": "minecraft:copper_block",
+        "d": "minecraft:furnace",
+        "e": "embers:mechanical_core"
+      }
+    },
+    {
+      "output": "wtwfacore:dawnstone_machine_frame",
+      "pattern": ["aba", "bcb", "aba"],
+      "key": {"a": "embers:dawnstone_ingot", "b": "embers:dawnstone_plate", "c": "wtwfacore:caminite_machine_frame"}
+    },
+    {
+      "output": "embers:alchemy_pedestal",
+      "pattern": ["a a", "bcb", "ded"],
+      "key": {
+        "a": "embers:dawnstone_plate",
+        "b": "embers:dawnstone_ingot",
+        "c": "embers:ember_crystal",
+        "d": "embers:caminite_bricks",
+        "e": "wtwfacore:dawnstone_machine_frame"
+      }
+    },
+    {
+      "output": "embers:alchemy_tablet",
+      "pattern": [" a ", "bcb", "bdb"],
+      "key": {
+        "a": "embers:dawnstone_plate",
+        "b": "embers:caminite_bricks",
+        "c": "wtwfacore:dawnstone_machine_frame",
+        "d": "embers:dawnstone_ingot"
+      }
+    },
+    {
+      "output": "embers:beam_cannon",
+      "pattern": ["aba", "aba", "cdc"],
+      "key": {
+        "a": "thermal:copper_plate",
+        "b": "embers:ember_crystal",
+        "c": "embers:dawnstone_ingot",
+        "d": "wtwfacore:dawnstone_machine_frame"
+      }
+    },
+    {
+      "output": "embers:ancient_golem_spawn_egg",
+      "pattern": [" a ", "aba", " a "],
+      "key": {"a": "embers:caminite_brick", "b": "wtwfacore:stone_iron_ingot"}
+    },
+    {
+      "output": "embers_extended:liquifier",
+      "pattern": [" a ", "bcb", "ded"],
+      "key": {
+        "a": "embers:intelligent_apparatus",
+        "b": "thermal:steel_ingot",
+        "c": "embers:wildfire_core",
+        "d": "embers:dawnstone_plate",
+        "e": "wtwfacore:dawnstone_machine_frame"
+      }
+    },
+    {
+      "output": "embers_extended:ember_infuser",
+      "pattern": [" a ", "bcb", "ded"],
+      "key": {
+        "a": "embers:fluid_vessel",
+        "b": "embers:dawnstone_plate",
+        "c": "embers:focal_lens",
+        "d": "embers:caminite_bricks",
+        "e": "wtwfacore:dawnstone_machine_frame"
+      }
+    },
+    {
+      "output": "tconstruct:seared_melter",
+      "pattern": ["   ", "aba", "aca"],
+      "key": {"a": "tconstruct:seared_brick", "b": "wtwfacore:ember_dawnstone_component", "c": "embers:melter"}
+    },
+    {
+      "output": "tconstruct:seared_table",
+      "pattern": ["aaa", "aba", "a a"],
+      "key": {"a": "tconstruct:seared_brick", "b": "wtwfacore:ember_dawnstone_component"}
+    },
+    {
+      "output": "tconstruct:seared_basin",
+      "pattern": ["a a", "aba", "aaa"],
+      "key": {"a": "tconstruct:seared_brick", "b": "wtwfacore:ember_dawnstone_component"}
+    },
+    {
+      "output": "tconstruct:scorched_table",
+      "pattern": ["aaa", "aba", "a a"],
+      "key": {"a": "tconstruct:scorched_brick", "b": "wtwfacore:ember_dawnstone_component"}
+    },
+    {
+      "output": "tconstruct:scorched_basin",
+      "pattern": ["a a", "aba", "aaa"],
+      "key": {"a": "tconstruct:scorched_brick", "b": "wtwfacore:ember_dawnstone_component"}
+    },
+    {
+      "output": {"item": "alexscaves:cave_map", "nbt": "{BiomeTargetResourceKey:\"alexscaves:primordial_caves\"}"},
+      "pattern": [" a ", "aba", " a "],
+      "key": {"a": "embers:archaic_brick", "b": "minecraft:paper"},
+      "id": "wtwfacore:crafting/shaped/primordial_caves_map"
+    },
+    {
+      "output": "wtwfacore:stoneiron_machine_shell",
+      "pattern": [" a ", "aba", " a "],
+      "key": {"a": "wtwfacore:stone_iron_plate", "b": "wtwfacore:caminite_machine_frame"}
+    },
+    {
+      "output": "wtwfacore:dawnstone_machine_shell",
+      "pattern": [" a ", "aba", " a "],
+      "key": {"a": "embers:dawnstone_plate", "b": "wtwfacore:dawnstone_machine_frame"}
+    },
+    {
+      "output": "wtwfacore:dawnstone_crusher_controller",
+      "pattern": ["aba", "bcb", "aba"],
+      "key": {
+        "a": "wtwfacore:dawnstone_machine_frame",
+        "b": "embers:dawnstone_block",
+        "c": "wtwfacore:ember_dawnstone_component"
+      }
+    },
+    {
+      "output": "wtwfacore:item_input_bin_dawnstone",
+      "pattern": [" a ", "aba", " a "],
+      "key": {"a": "embers:dawnstone_plate", "b": "embers:bin"}
+    },
+    {
+      "output": "wtwfacore:item_output_bin_dawnstone",
+      "pattern": ["a a", " b ", "a a"],
+      "key": {"a": "embers:dawnstone_plate", "b": "embers:bin"}
+    },
+    {
+      "output": "wtwfacore:fluid_input_bin_dawnstone",
+      "pattern": [" a ", "aba", " a "],
+      "key": {"a": "embers:dawnstone_plate", "b": "embers:fluid_vessel"}
+    },
+    {
+      "output": "wtwfacore:ember_input_bin",
+      "pattern": [" a ", " b ", " c "],
+      "key": {
+        "a": "embers:copper_cell",
+        "b": "wtwfacore:ember_dawnstone_component",
+        "c": "wtwfacore:dawnstone_machine_frame"
+      }
+    },
+    {
+      "output": "wtwfacore:reinforced_archwood_planks",
+      "pattern": [" a ", "aba", " a "],
+      "key": {"a": "wtwfacore:burn_sun_plate", "b": "ars_nouveau:archwood_planks"}
+    },
+    {
+      "output": "3x wtwfacore:burn_sun_ingot",
+      "pattern": [" a ", "b c", " d "],
+      "key": {
+        "a": "wtwfacore:burn_sun_ingot",
+        "b": "embers_extended:duskstone_ingot",
+        "c": "embers_extended:nightstone_ingot",
+        "d": "wtwfacore:ember_dawnstone_ingot"
+      }
+    },
+    {
+      "output": "mob_grinding_utils:tank",
+      "pattern": ["aba", "bbb", "aba"],
+      "key": {"a": "embers:fluid_vessel", "b": "#forge:glass"}
+    },
+    {
+      "output": "4x portabletanks:basic_portable_tank",
+      "pattern": ["aba", "bcb", "aba"],
+      "key": {"a": "minecraft:iron_ingot", "b": "#forge:glass", "c": "mob_grinding_utils:tank"}
+    },
+    {
+      "output": "ars_nouveau:arcane_pedestal",
+      "pattern": ["aaa", " b ", "ccc"],
+      "key": {
+        "a": "#forge:ingots/electrum",
+        "b": "wtwfacore:source_gem_steel_machine_frame",
+        "c": "ars_nouveau:sourcestone"
+      }
+    },
+    {
+      "output": "16x alexscaves:depth_glass",
+      "pattern": ["aaa", "aba", "aaa"],
+      "key": {"a": "minecraft:glass", "b": "ars_nouveau:water_essence"}
+    },
+    {
+      "output": "ars_nouveau:source_jar",
+      "pattern": ["aaa", "bcb", "aaa"],
+      "key": {"a": "ars_nouveau:archwood_slab", "b": "#forge:glass", "c": "wtwfacore:source_gem_steel_machine_frame"}
+    },
+    {
+      "output": "ars_nouveau:alchemical_sourcelink",
+      "pattern": ["aba", "bcb", "aba"],
+      "key": {
+        "a": "minecraft:brewing_stand",
+        "b": "ars_nouveau:source_gem",
+        "c": "wtwfacore:source_gem_steel_machine_frame"
+      }
+    },
+    {
+      "output": "ars_nouveau:vitalic_sourcelink",
+      "pattern": ["aba", "bcb", "aba"],
+      "key": {
+        "a": "#forge:bones/wither",
+        "b": "ars_nouveau:source_gem",
+        "c": "wtwfacore:source_gem_steel_machine_frame"
+      }
+    },
+    {
+      "output": "ars_nouveau:mycelial_sourcelink",
+      "pattern": ["aba", "bcb", "aba"],
+      "key": {
+        "a": "minecraft:mycelium",
+        "b": "ars_nouveau:source_gem",
+        "c": "wtwfacore:source_gem_steel_machine_frame"
+      }
+    },
+    {
+      "output": "ars_nouveau:agronomic_sourcelink",
+      "pattern": ["aba", "bcb", "aba"],
+      "key": {
+        "a": "tconstruct:mattock",
+        "b": "ars_nouveau:source_gem",
+        "c": "wtwfacore:source_gem_steel_machine_frame"
+      }
+    },
+    {
+      "output": "ars_nouveau:volcanic_sourcelink",
+      "pattern": ["aba", "bcb", "aba"],
+      "key": {
+        "a": "wtwfacore:super_ember_fuel",
+        "b": "ars_nouveau:source_gem",
+        "c": "wtwfacore:source_gem_steel_machine_frame"
+      }
+    },
+    {
+      "output": "starbunclemania:fluid_sourcelink",
+      "pattern": ["aba", "bcb", "aba"],
+      "key": {
+        "a": "starbunclemania:source_condenser",
+        "b": "ars_nouveau:source_gem",
+        "c": "wtwfacore:source_gem_steel_machine_frame"
+      }
+    },
+    {
+      "output": "2x aetherworks:forge_vent",
+      "pattern": ["aba", "ccc", "ada"],
+      "key": {
+        "a": "wtwfacore:ember_dawnstone_ingot",
+        "b": "wtwfacore:source_netherite_component",
+        "c": "tconstruct:gold_bars",
+        "d": "wtwfacore:aetherworks_machine_frame"
+      }
+    },
+    {
+      "output": "aetherworks:forge_tool_station",
+      "pattern": [" a ", "bcb", "ded"],
+      "key": {
+        "a": "aetherworks:gem_aether",
+        "b": "wtwfacore:ember_dawnstone_plate",
+        "c": "wtwfacore:source_netherite_component",
+        "d": "#forge:storage_blocks/silver",
+        "e": "wtwfacore:aetherworks_machine_frame"
+      }
+    },
+    {
+      "output": "aetherworks:moonlight_amplifier",
+      "pattern": ["aba", "abb", "cdc"],
+      "key": {
+        "a": "wtwfacore:ember_dawnstone_plate",
+        "b": "aetherworks:aetherium_lens",
+        "c": "embers:dawnstone_block",
+        "d": "wtwfacore:aetherworks_machine_frame"
+      }
+    },
+    {
+      "output": "ae2:charger",
+      "pattern": ["aba", "c  ", "aba"],
+      "key": {
+        "a": "minecraft:iron_ingot",
+        "b": "wtwfacore:source_netherite_component",
+        "c": "wtwfacore:source_gem_steel_machine_frame"
+      }
+    },
+    {
+      "output": "wtwfacore:uninspired_computer",
+      "pattern": ["aba", "cdc", "ebe"],
+      "key": {
+        "a": "ae2:logic_processor",
+        "b": "wtwfacore:ultra_neodymium_plate",
+        "c": "ae2:calculation_processor",
+        "d": "wtwfacore:source_gem_steel_machine_frame",
+        "e": "ae2:engineering_processor"
+      }
+    },
+    {
+      "output": "ae2:drive",
+      "pattern": ["aba", "cd ", "aba"],
+      "key": {
+        "a": "minecraft:iron_ingot",
+        "b": "wtwfacore:source_netherite_component",
+        "c": "wtwfacore:source_gem_steel_machine_frame",
+        "d": "wtwfacore:complex_processing_computer"
+      }
+    },
+    {
+      "output": "ae2:pattern_provider",
+      "pattern": ["aba", "dcb", "ada"],
+      "key": {
+        "a": "minecraft:crafting_table",
+        "b": "ae2:formation_core",
+        "d": "ae2:annihilation_core",
+        "c": "ae2:interface"
+      }
+    },
+    {
+      "output": "ae2:interface",
+      "pattern": ["eba", "cdb", "ace"],
+      "key": {
+        "a": "wtwfacore:source_netherite_component",
+        "e": "ae2:fluix_glass_cable",
+        "b": "ae2:formation_core",
+        "c": "ae2:annihilation_core",
+        "d": "wtwfacore:source_gem_steel_machine_frame"
+      }
+    },
+    {
+      "output": "8x ae2:annihilation_core",
+      "pattern": [" a ", "bcb", " b "],
+      "key": {
+        "a": "wtwfacore:source_netherite_component",
+        "b": "pipez:universal_pipe",
+        "c": "wtwfacore:complex_processing_computer"
+      }
+    },
+    {
+      "output": "8x ae2:formation_core",
+      "pattern": [" a ", "aba", " c "],
+      "key": {
+        "a": "pipez:universal_pipe",
+        "b": "wtwfacore:complex_processing_computer",
+        "c": "wtwfacore:source_netherite_component"
+      }
+    },
+    {
+      "output": "ae2:crafting_unit",
+      "pattern": ["aba", "bcb", "aba"],
+      "key": {
+        "a": "wtwfacore:source_gem_steel_plate",
+        "b": "ae2:fluix_glass_cable",
+        "c": "wtwfacore:complex_processing_computer"
+      }
+    },
+    {
+      "output": "ae2:semi_dark_monitor",
+      "pattern": ["aba", "aca", "ada"],
+      "key": {
+        "a": "ae2:quartz_glass",
+        "c": "wtwfacore:complex_processing_computer",
+        "b": "ae2:formation_core",
+        "d": "ae2:annihilation_core"
+      }
+    },
+    {
+      "output": "ae2:crafting_accelerator",
+      "pattern": ["aba", "bcb", "aba"],
+      "key": {
+        "a": "wtwfacore:source_gem_steel_plate",
+        "b": "ae2:crafting_unit",
+        "c": "wtwfacore:source_gem_steel_machine_frame"
+      }
+    },
+    {
+      "output": "4x ae2:blank_pattern",
+      "pattern": ["aab", "acb", "abb"],
+      "key": {"a": "ae2:quartz_block", "b": "ae2:quartz_glass", "c": "wtwfacore:complex_processing_computer"}
+    },
+    {
+      "output": "embers:codebreaking_slate",
+      "pattern": ["aba", "cdc", "aca"],
+      "key": {
+        "a": "embers:dawnstone_plate",
+        "b": "embers:alchemical_waste",
+        "c": "minecraft:paper",
+        "d": "embers:ancient_codex"
+      },
+      "keep": "embers:ancient_codex"
+    },
+    {
+      "output": "explorerscompass:explorerscompass",
+      "pattern": [" a ", "bcb", " d "],
+      "key": {
+        "a": "embers:resonating_bell",
+        "b": "embers:archaic_circuit",
+        "c": "naturescompass:naturescompass",
+        "d": "embers:wildfire_core"
+      }
+    },
+    {
+      "output": "rootsclassic:mortar",
+      "pattern": ["a a", "a a", " a "],
+      "key": {"a": "rootsclassic:attuned_standing_stone"}
+    },
+    {
+      "output": "integrateddynamics:squeezer",
+      "pattern": ["aba", "cdc", "aea"],
+      "key": {
+        "a": "wtwfacore:uninspired_computer",
+        "b": "ae2:inscriber",
+        "c": "wtwfacore:root_wrapped_invar_plate",
+        "d": "wtwfacore:root_wrapped_invar_machine_frame",
+        "e": "embers:stamp_base"
+      }
+    },
+    {
+      "output": "wtwfacore:disposable_ritual_chalk",
+      "pattern": ["aba", "aca", "ada"],
+      "key": {
+        "a": "enchanted:quicklime",
+        "b": "minecraft:slime_block",
+        "c": "tconstruct:sky_slime",
+        "d": "tconstruct:ender_slime"
+      }
+    }
+  ]
+}

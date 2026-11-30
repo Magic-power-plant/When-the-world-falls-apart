@@ -1,0 +1,11 @@
+{
+  "type": "tconstruct:melting",
+  "recipes": [
+    {
+      "input": "wtwfacore:burn_sun_ingot",
+      "result": "900x wtwfacore:motlen_burn_sun",
+      "temperature": 1450,
+      "time": 100
+    }
+  ]
+}

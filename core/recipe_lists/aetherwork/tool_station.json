@@ -1,0 +1,17 @@
+{
+  "type": "aetherworks:tool_station",
+  "recipes": [
+    {
+      "input": [
+        "embers:stamper",
+        "embers:stamper",
+        {"item": "avaritia:singularity", "nbt": "{Id:\"wtwfacore:bookshelf_singularity\"}", "partial": true},
+        "embers:stamp_base",
+        "embers:stamp_base"
+      ],
+      "output": "wtwfacore:shattered_pages",
+      "temperature": 2000,
+      "temperature_rate": 20
+    }
+  ]
+}

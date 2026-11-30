@@ -1,0 +1,75 @@
+{
+  "type": "embers:stamping",
+  "recipes": [
+    {
+      "fluid": "90x #forge:molten/high_carbon_iron",
+      "output": "#forge:ingots/high_carbon_iron",
+      "stamp": "embers:ingot_stamp",
+      "requireTags": ["forge:ingots/iron"]
+    },
+    {
+      "fluid": "90x #forge:molten_steel",
+      "output": "#wtwfacore:item/steel_billet",
+      "stamp": "wtwfacore:stone_iron_block",
+      "requireTags": ["forge:ingots/iron"]
+    },
+    {
+      "fluid": "90x #forge:molten/ember_dawnstone",
+      "output": "#forge:plates/ember_dawnstone",
+      "stamp": "embers:plate_stamp",
+      "requireTags": ["forge:ingots/iron"]
+    },
+    {
+      "fluid": "90x #forge:molten/ember_dawnstone",
+      "output": "#forge:ingots/ember_dawnstone",
+      "stamp": "embers:ingot_stamp",
+      "requireTags": ["forge:ingots/iron"]
+    },
+    {
+      "fluid": "90x #forge:molten/spirit_silver",
+      "output": "#forge:ingots/spirit_silver",
+      "stamp": "embers:ingot_stamp",
+      "requireTags": ["forge:ingots/iron"]
+    },
+    {
+      "fluid": "90x #forge:molten/spirit_silver",
+      "output": "#forge:plates/spirit_silver",
+      "stamp": "embers:plate_stamp",
+      "requireTags": ["forge:ingots/iron"]
+    },
+    {
+      "fluid": "90x #forge:molten/nightstone",
+      "output": "#forge:ingots/nightstone",
+      "stamp": "embers:ingot_stamp",
+      "requireTags": ["forge:ingots/iron"]
+    },
+    {
+      "fluid": "90x #forge:molten/duskstone",
+      "output": "#forge:ingots/duskstone",
+      "stamp": "embers:ingot_stamp",
+      "requireTags": ["forge:ingots/iron"]
+    },
+    {"input": "minecraft:iron_ingot", "output": "#thermal:iron_plate", "stamp": "embers:plate_stamp"},
+    {"input": "minecraft:copper_ingot", "output": "thermal:copper_plate", "stamp": "embers:plate_stamp"},
+    {
+      "input": "embers:raw_caminite_block",
+      "output": "embers:raw_caminite_plate",
+      "stamp": "embers:plate_stamp"
+    },
+    {"input": "#forge:ingots/silver", "output": "thermal:silver_plate", "stamp": "embers:plate_stamp"},
+    {"input": "#forge:ingots/lead", "output": "thermal:lead_plate", "stamp": "embers:plate_stamp"},
+    {"input": "thermal:sulfur", "output": "thermal:sulfur_dust", "stamp": "embers:flat_stamp"},
+    {
+      "input": "wtwfacore:root_wrapped_invar_ingot",
+      "output": "wtwfacore:root_wrapped_invar_plate",
+      "stamp": "embers:flat_stamp"
+    },
+    {"input": "wtwfacore:drygmy_head", "output": "wtwfacore:drygmy_brain", "stamp": "embers:flat_stamp"},
+    {
+      "input": "rftoolsbase:dimensionalshard",
+      "fluid": "10x wtwfacore:history_adhesive",
+      "output": "wtwfacore:dimensional_reath",
+      "stamp": "ae2:controller"
+    }
+  ]
+}

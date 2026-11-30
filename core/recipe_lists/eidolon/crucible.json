@@ -1,0 +1,87 @@
+{
+  "type": "eidolon:crucible",
+  "recipes": [
+    {
+      "steps": [
+        {
+          "items": ["eidolon:offering_incense", "eidolon:restoration_incense", "eidolon:gloom_incense"],
+          "stirs": 3
+        },
+        {"items": ["eidolon:deathbane_incense", "eidolon:tough_incense", "eidolon:frail_incense"], "stirs": 3},
+        {
+          "items": ["eidolon:frostbind_incense", "eidolon:tether_incense", "eidolon:purity_incense"],
+          "stirs": 3
+        },
+        {
+          "items": ["eidolon:quicken_incense", "eidolon:bloodlust_incense", "eidolon:soul_harvest_incense"],
+          "stirs": 3
+        },
+        {"items": ["eidolon:undeath_incense"], "stirs": 1}
+      ],
+      "id": "wtwfacore:eidolon/crucible/mixed_incense",
+      "result": "4x wtwfacore:mixed_incense"
+    },
+    {
+      "steps": [
+        {"items": ["wtwfacore:mixed_incense"], "stirs": 2},
+        {"items": ["eidolon:tallow", "eidolon:tallow", "eidolon:tallow"], "stirs": 2}
+      ],
+      "id": "wtwfacore:eidolon/crucible/fragrant_fat",
+      "result": "wtwfacore:fragrant_fat"
+    },
+    {
+      "steps": [
+        {"items": ["eidolon:crucible"]},
+        {
+          "items": [
+            "wtwfacore:weighty_lead_machine_frame",
+            "wtwfacore:weighty_lead_ingot",
+            "wtwfacore:weighty_lead_ingot",
+            "wtwfacore:weighty_lead_ingot",
+            "wtwfacore:weighty_lead_ingot"
+          ],
+          "stirs": 4
+        },
+        {
+          "items": [
+            "wtwfacore:fragrant_fat",
+            "wtwfacore:fragrant_fat",
+            "wtwfacore:fragrant_fat",
+            "wtwfacore:fragrant_fat",
+            "wtwfacore:fragrant_fat",
+            "wtwfacore:fragrant_fat"
+          ],
+          "stirs": 6
+        }
+      ],
+      "id": "wtwfacore:eidolon/crucible/witch_cauldron",
+      "result": "enchanted:witch_cauldron"
+    },
+    {
+      "steps": [
+        {"items": ["enchanted:breath_of_the_goddess", "wtwfacore:flow_stars"], "stirs": 2},
+        {
+          "items": [
+            {
+              "item": "avaritia:singularity",
+              "nbt": "{Id:\"wtwfacore:ender_pearl_singularity\"}",
+              "partial": true
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "item": "avaritia:singularity",
+              "nbt": "{Id:\"wtwfacore:ender_pearl_singularity\"}",
+              "partial": true
+            }
+          ]
+        },
+        {"items": ["botania:purple_mystical_flower"], "stirs": 1}
+      ],
+      "id": "wtwfacore:eidolon/crucible/tear_of_the_goddess",
+      "result": "enchanted:tear_of_the_goddess"
+    }
+  ]
+}

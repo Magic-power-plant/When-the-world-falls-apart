@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:smelting",
+  "recipes": [
+    {"output": "wtwfacore:stone_iron_ingot", "input": "wtwfacore:stone_iron_dust"},
+    {"output": "eidolon:withered_heart", "input": "minecraft:nether_star"}
+  ]
+}

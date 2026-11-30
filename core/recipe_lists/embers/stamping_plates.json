@@ -1,0 +1,32 @@
+{
+  "type": "embers:stamping",
+  "variants": [
+    "aetherium",
+    "bronze",
+    "burn_sun",
+    "calorite",
+    "constantan",
+    "dawnstone",
+    "desh",
+    "dwarven_mithril",
+    "electrum",
+    "ember_dawnstone",
+    "enderium",
+    "gold",
+    "heavy",
+    "invar",
+    "lumium",
+    "netherite",
+    "nickel",
+    "ostrum",
+    "rose_gold",
+    "signalum",
+    "source_gem_steel",
+    "spirit_silver",
+    "steel",
+    "stone_iron",
+    "tin",
+    "ultra_neodymium"
+  ],
+  "recipes": [{"input": "#forge:ingots/{variant}", "output": "#forge:plates/{variant}", "stamp": "embers:plate_stamp"}]
+}

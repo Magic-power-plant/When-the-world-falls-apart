@@ -1,0 +1,10 @@
+{
+  "type": "tconstruct:material_fluid",
+  "recipes": [
+    {
+      "fluid": {"amount": 90, "fluid": "wtwfacore:motlen_burn_sun"},
+      "temperature": 800,
+      "output": "wtwfacore:burn_sun"
+    }
+  ]
+}

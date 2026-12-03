@@ -1,7 +1,0 @@
-{
-  "type": "starbunclemania:fluid_sourcelink",
-  "recipes": [
-    {"fluid": "wtwfacore:compression_liquid_source", "mbToSourceRatio": 10},
-    {"fluid": "wtwfacore:double_compression_liquid_source", "mbToSourceRatio": 100}
-  ]
-}

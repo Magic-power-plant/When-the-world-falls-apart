@@ -1,0 +1,49 @@
+# 黎明石粉碎机（wtwfacore:dawnstone_crusher_controller）
+# 文件顶层的 type 选择工艺；每条配方写在 recipes 列表下，以 “- ” 开头。
+# id 必填，使用唯一的 命名空间:路径。duration 为加工时长（tick）。
+# inputItems / outputItems 写物品，数量可写成 '2x 物品ID'；inputFluids / outputFluids 写 '流体ID 数量'（mB）。多项写成列表。
+# 条目中的输入输出按整次加工计算，perTick 下的同名字段按每 tick 计算。可选 structure 用 block 指定结构方块 ID，min、max 指定其数量范围。
+#
+# 条目示例（写在 recipes 下）
+# - id: wtwfacore:dawnstone_crusher/merammer_resin_example
+#   inputItems:
+#     - 2x eidolon:merammer_root
+#     - eidolon:pewter_blend
+#     - wtwfacore:nouveau_essence
+#   outputItems: eidolon:merammer_resin
+#   duration: 500
+#   structure:
+#     min: 1
+#     max: 1
+#     block: wtwfacore:liquid_ember_complete_combustion_unit
+#   perTick:
+#     inputFluids: embers_extended:liquid_ember 50
+
+type: wtwfacore:dawnstone_crusher_controller
+recipes:
+- id: wtwfacore:dawnstone_crusher/merammer_resin
+  inputItems:
+  - 2x eidolon:merammer_root
+  - eidolon:pewter_blend
+  - wtwfacore:nouveau_essence
+  outputItems: eidolon:merammer_resin
+  duration: 500
+  structure:
+    min: 1
+    max: 1
+    block: wtwfacore:liquid_ember_complete_combustion_unit
+  perTick:
+    inputFluids: embers_extended:liquid_ember 50
+- id: wtwfacore:dawnstone_crusher/treated_wood_plank
+  inputItems:
+    item: avaritia:singularity
+    nbt: '{Id:"wtwfacore:treated_wood_singularity"}'
+    partial: true
+  outputItems: 80x wtwfacore:treated_wood_plank
+  duration: 500
+  structure:
+    min: 1
+    max: 1
+    block: wtwfacore:liquid_ember_complete_combustion_unit
+  perTick:
+    inputFluids: embers_extended:liquid_ember 25

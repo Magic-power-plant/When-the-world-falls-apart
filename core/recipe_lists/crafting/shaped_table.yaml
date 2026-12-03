@@ -1,0 +1,82 @@
+# 扩展工作台有序合成（extendedcrafting:shaped_table）
+# 文件顶层的 type 选择工艺；每条配方写在 recipes 列表下，以 “- ” 开头。
+# pattern 每行对应工作台的一行，各行等宽，尺寸须适合目标工作台。用引号保留空格（空槽）。
+# key 为每个非空字符指定物品 ID 或标签，例如 '#forge:ingots/iron'。output 写产物。
+# 可选 id 指定唯一的配方 ID，省略时自动生成。
+#
+# 条目示例（写在 recipes 下）
+# - pattern:
+#     - aaaaa
+#     - a   a
+#     - a   a
+#     - a   a
+#     - aaaaa
+#   key:
+#     a: eidolon:pewter_ingot
+#   output: wtwfacore:pewter_machine_frame
+
+type: extendedcrafting:shaped_table
+recipes:
+- output: wtwfacore:pewter_machine_frame
+  pattern:
+  - abbba
+  - bcdcb
+  - befeb
+  - bcdcb
+  - abbba
+  key:
+    a: wtwfacore:weighty_lead_ingot
+    b: eidolon:pewter_ingot
+    c: eidolon:pewter_inlay
+    d: eidolon:pewter_nugget
+    e: rootsclassic:crystal_staff
+    f: wtwfacore:root_wrapped_invar_machine_frame
+- output: wtwfacore:weighty_lead_machine_frame
+  pattern:
+  - abbba
+  - bcccb
+  - bcdcb
+  - bcccb
+  - abbba
+  key:
+    a: eidolon:pewter_inlay
+    b: wtwfacore:weighty_lead_ingot
+    c:
+      item: rootsclassic:spell_powder
+      nbt: '{"rootsclassic:effect":"rootsclassic:orange_tulip","rootsclassic:efficiency":1,"rootsclassic:potency":1,"rootsclassic:size":1}'
+      partial: true
+    d: wtwfacore:root_wrapped_invar_machine_frame
+- output: enchanted:witch_oven
+  pattern:
+  - abcba
+  - addda
+  - aeeea
+  key:
+    a:
+      item: avaritia:singularity
+      nbt: '{Id:"avaritia:coal"}'
+      partial: true
+    b: wtwfacore:weighty_lead_machine_frame
+    c: aether:sun_altar
+    d: aether:light_hellfire_stone
+    e:
+      item: tconstruct:scorched_anvil
+      nbt: '{texture:"twilightforest:fiery_block",tic_persistent:{}}'
+      partial: true
+- output: enchanted:altar
+  pattern:
+  - defeg
+  - hijik
+  - abbbc
+  key:
+    a: enchanted:hint_of_rebirth
+    b: wtwfacore:flow_stars
+    c: enchanted:whiff_of_magic
+    d: enchanted:breath_of_the_goddess
+    e: enchanted:foul_fume
+    f: wtwfacore:weighty_lead_machine_frame
+    g: enchanted:odour_of_purity
+    h: enchanted:exhale_of_the_horned_one
+    i: rootsclassic:attuned_standing_stone
+    j: rootsclassic:altar
+    k: enchanted:reek_of_misfortune

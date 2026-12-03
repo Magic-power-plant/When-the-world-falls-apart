@@ -1,0 +1,74 @@
+# 矮人炼金釜（wtwfacore:dwarf_alchemy_cauldron）
+# 文件顶层的 type 选择工艺；每条配方写在 recipes 列表下，以 “- ” 开头。
+# id 必填，使用唯一的 命名空间:路径。duration 为加工时长（tick）。
+# inputItems / outputItems 写物品，数量可写成 '2x 物品ID'；inputFluids / outputFluids 写 '流体ID 数量'（mB）。多项写成列表。
+# 条目中的输入输出按整次加工计算，perTick 下的同名字段按每 tick 计算。可选 structure 用 block 指定结构方块 ID，min、max 指定其数量范围。
+#
+# 条目示例（写在 recipes 下）
+# - id: wtwfacore:dwarf_cauldron/mind_nectar_example
+#   duration: 200
+#   inputItems: wtwfacore:shattered_pages
+#   inputFluids: wtwfacore:drygmy_brain_tissue 270
+#   outputFluids: wtwfacore:mind_nectar 180
+#   structure:
+#     min: 1
+#     max: 1
+#     block: wtwfacore:liquid_ember_complete_combustion_unit
+#   perTick:
+#     inputFluids: embers_extended:liquid_ember 50
+
+type: wtwfacore:dwarf_alchemy_cauldron
+recipes:
+- duration: 200
+  inputItems: wtwfacore:shattered_pages
+  inputFluids: wtwfacore:drygmy_brain_tissue 270
+  outputFluids: wtwfacore:mind_nectar 180
+  structure:
+    min: 1
+    max: 1
+    block: wtwfacore:liquid_ember_complete_combustion_unit
+  perTick:
+    inputFluids: embers_extended:liquid_ember 50
+  id: wtwfacore:dwarf_cauldron/mind_nectar
+- duration: 200
+  inputItems:
+  - 24x enchanted:wood_ash
+  - item: avaritia:singularity
+    nbt: '{Id:"wtwfacore:cobblestone_singularity"}'
+    partial: true
+  outputItems: 3x enchanted:quicklime
+  structure:
+    min: 1
+    max: 1
+    block: wtwfacore:liquid_ember_complete_combustion_unit
+  perTick:
+    inputFluids: embers_extended:liquid_ember 50
+  id: wtwfacore:dwarf_cauldron/quicklime
+- duration: 1000
+  inputItems:
+  - item: avaritia:singularity
+    nbt: '{Id:"avaritia:glowstone"}'
+    partial: true
+  - wtwfacore:dimensional_reath
+  outputItems: aether:aether_portal_frame
+  structure:
+    min: 1
+    max: 1
+    block: wtwfacore:liquid_ember_complete_combustion_unit
+  perTick:
+    inputFluids: embers_extended:liquid_ember 50
+  id: wtwfacore:dwarf_cauldron/aether_portal_frame
+- duration: 100
+  inputItems:
+  - 32x divinerpg:aquatic_ingot
+  - 24x divinerpg:aqua_ball
+  - enchanted:otherwhere_chalk
+  - 16x enchanted:quicklime
+  outputItems: wtwfacore:light_blue_chalk
+  structure:
+    min: 1
+    max: 1
+    block: wtwfacore:liquid_ember_complete_combustion_unit
+  perTick:
+    inputFluids: embers_extended:liquid_ember 100
+  id: wtwfacore:dwarf_cauldron/light_blue_chalk

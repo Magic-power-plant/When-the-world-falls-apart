@@ -1,0 +1,33 @@
+# AE2 压印器（ae2:inscriber）
+# 文件顶层的 type 选择工艺；每条配方写在 recipes 列表下，以 “- ” 开头。
+# top、middle、bottom 分别对应上、中、下槽，三项都要填写。result 写产物；本列表使用压印模式。
+# 可选 id 指定唯一的配方 ID，省略时自动生成。
+#
+# 条目示例（写在 recipes 下）
+# - bottom: ae2:annihilation_core
+#   middle: minecraft:chest
+#   top: ae2:formation_core
+#   result: wtwfacore:item_digital_transducer
+
+type: ae2:inscriber
+recipes:
+- bottom: ae2:annihilation_core
+  middle: minecraft:chest
+  top: ae2:formation_core
+  result: wtwfacore:item_digital_transducer
+- bottom: ae2:annihilation_core
+  middle: embers:fluid_vessel
+  top: ae2:formation_core
+  result: wtwfacore:fluid_digital_transducer
+- bottom: ae2:annihilation_core
+  middle: botania:mana_pool
+  top: ae2:formation_core
+  result: wtwfacore:mana_digital_transducer
+- bottom: ae2:annihilation_core
+  middle: ars_nouveau:source_jar
+  top: ae2:formation_core
+  result: wtwfacore:source_digital_transducer
+- bottom: ae2:annihilation_core
+  middle: ae2:energy_cell
+  top: ae2:formation_core
+  result: wtwfacore:energy_digital_transducer

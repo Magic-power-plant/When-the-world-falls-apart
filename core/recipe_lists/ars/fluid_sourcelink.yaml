@@ -1,0 +1,15 @@
+# 流体魔源转换（starbunclemania:fluid_sourcelink）
+# 文件顶层的 type 选择工艺；每条配方写在 recipes 列表下，以 “- ” 开头。
+# fluid 写流体注册 ID，mbToSourceRatio 写该流体的 mB 到魔源的换算系数。
+# 可选 id 指定唯一的配方 ID，省略时自动生成。
+#
+# 条目示例（写在 recipes 下）
+# - fluid: wtwfacore:compression_liquid_source
+#   mbToSourceRatio: 10
+
+type: starbunclemania:fluid_sourcelink
+recipes:
+- fluid: wtwfacore:compression_liquid_source
+  mbToSourceRatio: 10
+- fluid: wtwfacore:double_compression_liquid_source
+  mbToSourceRatio: 100

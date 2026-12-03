@@ -1,0 +1,34 @@
+# 余烬挖掘（embers:excavation）
+# 文件顶层的 type 选择工艺；每条配方写在 recipes 列表下，以 “- ” 开头。
+# blockTag 写环境方块标签 ID（省略 #），blockAmount 写所需方块数，maxHeight 写最高 Y 坐标。
+# output 为产物，chance 为概率（0～1），weight 为抽取时的相对权重。
+# 可选 id 指定唯一的配方 ID，省略时自动生成。
+#
+# 条目示例（写在 recipes 下）
+# - output: minecraft:clay_ball
+#   blockTag: minecraft:block/clay
+#   blockAmount: 9
+#   chance: 0.75
+#   weight: 50
+#   maxHeight: 2147483647
+
+type: embers:excavation
+recipes:
+- output: minecraft:clay_ball
+  blockTag: minecraft:block/clay
+  blockAmount: 9
+  chance: 0.75
+  weight: 50
+  maxHeight: 2147483647
+- output: minecraft:clay
+  blockTag: minecraft:block/clay
+  blockAmount: 9
+  chance: 0.25
+  weight: 10
+  maxHeight: 2147483647
+- output: minecraft:sand
+  blockTag: minecraft:sand
+  blockAmount: 9
+  chance: 0.25
+  weight: 100
+  maxHeight: 2147483647

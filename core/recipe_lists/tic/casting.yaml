@@ -1,0 +1,64 @@
+# 匠魂铸造盆（tconstruct:casting_basin）
+# 文件顶层的 type 选择工艺；每条配方写在 recipes 列表下，以 “- ” 开头。
+# fluid 指定流体及 mB 数量。用 {fluid: 流体ID, amount: 90} 指定流体，或用 {tag: 标签ID, amount: 90} 指定标签。
+# result 或 output 写产物。可选 cast 写铸模，castConsumed 用 true / false 表示是否消耗铸模，coolingTime 为冷却时长（tick，默认 120）。
+# 可选 id 指定唯一的配方 ID，省略时自动生成。
+#
+# 条目示例（写在 recipes 下）
+# - cast: wtwfacore:entangle_aura_root
+#   output: wtwfacore:root_wrapped_invar_ingot
+#   fluid:
+#     amount: 180
+#     tag: forge:molten_invar
+#   castConsumed: true
+#   coolingTime: 100
+
+type: tconstruct:casting_basin
+recipes:
+- cast: wtwfacore:entangle_aura_root
+  output: wtwfacore:root_wrapped_invar_ingot
+  fluid:
+    amount: 180
+    tag: forge:molten_invar
+  castConsumed: true
+  coolingTime: 100
+- cast: rootsclassic:infernal_bulb
+  output: wtwfacore:inferno_bulb_seed
+  fluid:
+    amount: 20000
+    fluid: tconstruct:blazing_blood
+  castConsumed: true
+  coolingTime: 2000
+- cast: wtwfacore:life_sustaining_metal
+  output: extendedcrafting:black_iron_ingot
+  fluid:
+    amount: 1000
+    fluid: tconstruct:molten_hepatizon
+  castConsumed: true
+  coolingTime: 200
+- cast:
+    item: rootsclassic:spell_powder
+    nbt: '{"rootsclassic:effect":"rootsclassic:sunflower"}'
+    partial: true
+  output: extendedcrafting:luminessence
+  fluid:
+    amount: 10000
+    fluid: thermal:glowstone
+  castConsumed: true
+  coolingTime: 200
+- cast: wtwfacore:uninspired_computer
+  output: wtwfacore:complex_processing_computer
+  fluid: 360x wtwfacore:mind_nectar
+  castConsumed: true
+  coolingTime: 4000
+- cast:
+    item: avaritia:singularity
+    nbt: '{Id:"wtwfacore:wooden_singularity"}'
+    partial: true
+  result:
+    item: avaritia:singularity
+    nbt:
+      Id: wtwfacore:treated_wood_singularity
+  fluid: 125000x thermal:creosote
+  castConsumed: true
+  coolingTime: 20000

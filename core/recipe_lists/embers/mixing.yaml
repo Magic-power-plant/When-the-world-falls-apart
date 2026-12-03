@@ -1,0 +1,54 @@
+# 余烬流体混合（embers:mixing）
+# 文件顶层的 type 选择工艺；每条配方写在 recipes 列表下，以 “- ” 开头。
+# inputs 逐项列出输入流体，output 写输出流体。用 '数量x 流体ID' 表示 mB 数量；流体标签写成 '18x #forge:molten_copper'，整串加引号。
+# 可选 id 指定唯一的配方 ID，省略时自动生成。
+#
+# 条目示例（写在 recipes 下）
+# - inputs:
+#     - '18x #forge:molten_copper'
+#     - '9x #forge:molten_gold'
+#     - '10x #forge:fluids/liquid_amber'
+#   output: '18x #forge:molten_dawnstone'
+
+type: embers:mixing
+recipes:
+- inputs:
+  - '18x #forge:molten_copper'
+  - '9x #forge:molten_gold'
+  - '10x #forge:fluids/liquid_amber'
+  output: '18x #forge:molten_dawnstone'
+- inputs:
+  - '9x #forge:molten_iron'
+  - '9x #forge:fluid/liquid_coal'
+  output: '9x #forge:molten/high_carbon_iron'
+- inputs:
+  - '9x #forge:molten_iron'
+  - '9x #forge:molten/raw_steel'
+  output: '18x #forge:molten_steel'
+- inputs:
+  - '9x #forge:molten_silver'
+  - '9x #forge:molten/heavy'
+  output: '18x #forge:molten/spirit_silver'
+- inputs:
+  - '9x #forge:molten_dawnstone'
+  - '10x #forge:fluid/liquid_ember'
+  - '10x #forge:fluid/dwarven_oil'
+  output: '9x #forge:molten/ember_dawnstone'
+- inputs:
+  - '9x #forge:molten/ember_dawnstone'
+  - '9x #forge:molten/spirit_silver'
+  output: '18x #forge:molten/duskstone'
+- inputs:
+  - '9x #forge:molten/ember_dawnstone'
+  - '9x #forge:molten_steel'
+  output: '18x #forge:molten/nightstone'
+- inputs:
+  - 3x aetherworks:alchemic_precursor
+  - 3x aetherworks:aether_gas_impure
+  - '3x #forge:molten_netherite'
+  output: 6x aetherworks:aether_gas
+- inputs:
+  - 10x aetherworks:alchemic_precursor
+  - 10x tconstruct:potion
+  - 10x wtwfacore:herb_residue_liquid
+  output: 30x wtwfacore:alchemical_extraction_liquid

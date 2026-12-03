@@ -1,0 +1,24 @@
+# 余烬熔融（embers:melting）
+# 文件顶层的 type 选择工艺；每条配方写在 recipes 列表下，以 “- ” 开头。
+# input 写原料，output 写流体及 mB 数量，例如 '90x #forge:molten_iron'；含 # 的简写整体加引号。
+# conditionTag 写需要非空的物品标签 ID（省略 #），多个标签可写成列表。
+# 顶层 variants 每个值生成一组配方；条目字符串中的 {variant} 替换为当前值，显式 id 也可使用它。
+# 可选 id 指定唯一的配方 ID，省略时自动生成。
+#
+# 条目示例（写在 recipes 下）
+# - id: wtwfacore:embers/melting/{variant}_example
+#   input: '#forge:dusts/{variant}'
+#   output: '90x #forge:molten_{variant}'
+#   conditionTag: forge:dusts/{variant}
+
+type: embers:melting
+variants:
+- iron
+- silver
+- gold
+- copper
+recipes:
+- input: '#forge:dusts/{variant}'
+  output: '90x #forge:molten_{variant}'
+  conditionTag: forge:dusts/{variant}
+  id: wtwfacore:embers/melting/{variant}

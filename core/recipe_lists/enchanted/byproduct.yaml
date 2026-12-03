@@ -1,0 +1,13 @@
+# 副产物（enchanted:byproduct）
+# 文件顶层的 type 选择工艺；每条配方写在 recipes 列表下，以 “- ” 开头。
+# ingredients 写触发副产物的单个原料，字段名使用复数；result 写产出的物品。
+# 可选 id 指定唯一的配方 ID，省略时自动生成。
+#
+# 条目示例（写在 recipes 下）
+# - ingredients: minecraft:nether_star
+#   result: wtwfacore:flow_stars
+
+type: enchanted:byproduct
+recipes:
+- ingredients: minecraft:nether_star
+  result: wtwfacore:flow_stars

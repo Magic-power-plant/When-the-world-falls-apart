@@ -1,4 +1,0 @@
-{
-  "type": "wtwfacore:modular_drygmy",
-  "recipes": [{"inputItems": "ars_nouveau:source_gem", "id": "wtwfacore:modular_drygmy/source_gem"}]
-}

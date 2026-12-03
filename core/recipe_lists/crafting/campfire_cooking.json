@@ -1,9 +1,0 @@
-{
-  "type": "minecraft:campfire_cooking",
-  "recipes": [
-    {"output": "wtwfacore:stone_iron_ingot", "input": "wtwfacore:stone_iron_dust", "xp": 0.35, "time": 100},
-    {"output": "embers:caminite_brick", "input": "embers:caminite_blend", "xp": 0.35, "time": 100},
-    {"output": "embers:caminite_plate", "input": "embers:raw_caminite_plate", "xp": 0.35, "time": 100},
-    {"output": "embers:ingot_stamp", "input": "embers:raw_ingot_stamp", "xp": 0.35, "time": 100}
-  ]
-}

@@ -1,0 +1,58 @@
+# AE2 压印器（ae2:inscriber）
+# 文件顶层的 type 选择工艺；每条配方写在 recipes 列表下，以 “- ” 开头。
+# top、middle、bottom 分别对应上、中、下槽，三项都要填写。result 写产物；本列表使用压印模式。
+# 顶层 variants 每个值生成一组配方；条目字符串中的 {variant} 替换为当前值，显式 id 也可使用它。
+# 可选 id 指定唯一的配方 ID，省略时自动生成。
+#
+# 条目示例（写在 recipes 下）
+# - bottom: wtwfacore:{variant}_storage_circuits_etched_substrate
+#   middle: tconstruct:queens_slime_ingot
+#   top: wtwfacore:item_digital_transducer
+#   result: ae2:cell_component_{variant}
+
+type: ae2:inscriber
+variants:
+- 1k
+- 4k
+- 16k
+recipes:
+- bottom: wtwfacore:{variant}_storage_circuits_etched_substrate
+  middle: tconstruct:queens_slime_ingot
+  top: wtwfacore:item_digital_transducer
+  result: ae2:cell_component_{variant}
+- bottom: wtwfacore:{variant}_storage_circuits_etched_substrate
+  middle: tconstruct:queens_slime_ingot
+  top: wtwfacore:fluid_digital_transducer
+  result: wtwfacore:{variant}_fluid_cell
+- bottom: wtwfacore:{variant}_storage_circuits_etched_substrate
+  middle: tconstruct:queens_slime_ingot
+  top: wtwfacore:mana_digital_transducer
+  result: wtwfacore:{variant}_mana_cell
+- bottom: wtwfacore:{variant}_storage_circuits_etched_substrate
+  middle: tconstruct:queens_slime_ingot
+  top: wtwfacore:energy_digital_transducer
+  result: appflux:core_{variant}
+- bottom: wtwfacore:{variant}_storage_circuits_etched_substrate
+  middle: tconstruct:queens_slime_ingot
+  top: wtwfacore:source_digital_transducer
+  result: wtwfacore:{variant}_source_cell
+- bottom: ae2:item_cell_housing
+  middle: tinkersinnovation:slimton_ingot
+  top: ae2:cell_component_{variant}
+  result: ae2:item_storage_cell_{variant}
+- bottom: ae2:fluid_cell_housing
+  middle: tinkersinnovation:slimton_ingot
+  top: wtwfacore:{variant}_fluid_cell
+  result: ae2:fluid_storage_cell_{variant}
+- bottom: arseng:source_cell_housing
+  middle: tinkersinnovation:slimton_ingot
+  top: wtwfacore:{variant}_source_cell
+  result: arseng:source_storage_cell_{variant}
+- bottom: appflux:fe_cell_housing
+  middle: tinkersinnovation:slimton_ingot
+  top: appflux:core_{variant}
+  result: appflux:fe_{variant}_cell
+- bottom: appbot:mana_cell_housing
+  middle: tinkersinnovation:slimton_ingot
+  top: wtwfacore:{variant}_mana_cell
+  result: appbot:mana_storage_cell_{variant}

@@ -1,0 +1,24 @@
+# 以太砧锻造（aetherworks:aetherium_anvil）
+# 文件顶层的 type 选择工艺；每条配方写在 recipes 列表下，以 “- ” 开头。
+# input 写待锻造的物品，output 写产物。count 为产出数量，chance 为产出概率（0～1，默认 1）。
+# 可选锻造参数及默认值：difficulty 难度 5，emberPerHit 每击消耗余烬 90，numberOfHits 锤击次数 25，temperatureMin / temperatureMax 温度范围 2200～2500。
+# 可选 id 指定唯一的配方 ID，省略时自动生成。
+#
+# 条目示例（写在 recipes 下）
+# - input: wtwfacore:refine_inferno_bulb
+#   output: wtwfacore:aetherwork_inferno_bulb
+#   difficulty: 3
+#   emberPerHit: 100
+#   numberOfHits: 5
+#   temperatureMax: 3000
+#   temperatureMin: 2000
+
+type: aetherworks:aetherium_anvil
+recipes:
+- input: wtwfacore:refine_inferno_bulb
+  output: wtwfacore:aetherwork_inferno_bulb
+  difficulty: 3
+  emberPerHit: 100
+  numberOfHits: 5
+  temperatureMax: 3000
+  temperatureMin: 2000

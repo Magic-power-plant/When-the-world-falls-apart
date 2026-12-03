@@ -1,0 +1,21 @@
+# 匠魂熔融（tconstruct:melting）
+# 文件顶层的 type 选择工艺；每条配方写在 recipes 列表下，以 “- ” 开头。
+# input 写原料，result 写流体产物，如 '100x wtwfacore:delicious_jam'（100 mB）。temperature 写熔融温度，time 写配方耗时。
+# 可选 id 指定唯一的配方 ID，省略时自动生成。
+#
+# 条目示例（写在 recipes 下）
+# - input: rootsclassic:fruit_salad
+#   result: 100x wtwfacore:delicious_jam
+#   temperature: 300
+#   time: 100
+
+type: tconstruct:melting
+recipes:
+- input: rootsclassic:fruit_salad
+  result: 100x wtwfacore:delicious_jam
+  temperature: 300
+  time: 100
+- input: wtwfacore:burn_sun_ingot
+  result: 900x wtwfacore:motlen_burn_sun
+  temperature: 1450
+  time: 100

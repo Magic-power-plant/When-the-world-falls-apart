@@ -1,0 +1,86 @@
+# 灌注室（ars_nouveau:imbuement）
+# 文件顶层的 type 选择工艺；每条配方写在 recipes 列表下，以 “- ” 开头。
+# input 写室内原料，pedestalItems 列出基座原料，无基座时写 []。source 写魔源消耗，output 写产物。
+# 原料标签需加引号，如 '#embers:ember/grit'；多个产物可写成 '2x embers:ember_shard'。
+# 可选 id 指定唯一的配方 ID，省略时自动生成。
+#
+# 条目示例（写在 recipes 下）
+# - input: '#embers:ember/grit'
+#   output: embers:ember_shard
+#   source: 1000
+#   pedestalItems: []
+
+type: ars_nouveau:imbuement
+recipes:
+- input: '#embers:ember/grit'
+  output: embers:ember_shard
+  source: 1000
+  pedestalItems: []
+- input: '#embers:ember/shard'
+  output: embers:ember_crystal
+  source: 2000
+  pedestalItems: []
+- input: '#embers:ember/crystal'
+  output: embers:ember_crystal_cluster
+  source: 3000
+  pedestalItems: []
+- input: wtwfacore:essence_base
+  output: wtwfacore:tree_essence
+  source: 2000
+  pedestalItems:
+  - '#minecraft:saplings'
+  - '#forge:seeds'
+  - '#minecraft:flowers'
+- input: wtwfacore:essence_base
+  output: wtwfacore:metal_essence
+  source: 2000
+  pedestalItems:
+  - minecraft:gold_ingot
+  - '#forge:ingots/silver'
+  - '#forge:ingots/copper'
+- input: wtwfacore:source_gem_steel_machine_frame
+  output: ars_nouveau:arcane_core
+  source: 10000
+  pedestalItems:
+  - thermal:electrum_block
+  - ars_nouveau:sourcestone
+  - ars_nouveau:sourcestone
+  - ars_nouveau:sourcestone
+  - ars_nouveau:sourcestone
+- input: wtwfacore:source_gem_steel_machine_frame
+  output: ars_nouveau:enchanting_apparatus
+  source: 10000
+  pedestalItems:
+  - thermal:electrum_block
+  - ars_nouveau:sourcestone
+  - ars_nouveau:sourcestone
+  - ars_nouveau:air_essence
+  - wtwfacore:metal_essence
+  - wtwfacore:tree_essence
+  - ars_nouveau:earth_essence
+  - ars_nouveau:water_essence
+  - ars_nouveau:fire_essence
+- input: wtwfacore:purified_alloy_mass
+  output: wtwfacore:annealed_alloy_ingot_semi_stable
+  source: 1000
+  pedestalItems: []
+- input: wtwfacore:raw_source_gem_steel
+  output: wtwfacore:source_gem_steel_ingot
+  source: 1000
+  pedestalItems: []
+- input: wtwfacore:source_gem_steel_machine_frame
+  output: ars_nouveau:relay
+  source: 1000
+  pedestalItems:
+  - ars_nouveau:source_gem
+  - ars_nouveau:source_gem
+  - minecraft:gold_ingot
+  - minecraft:gold_ingot
+- input: wtwfacore:1k_storage_circuits_etched_substrate
+  output: wtwfacore:4k_storage_circuits_etched_substrate
+  source: 10000
+  pedestalItems:
+  - wtwfacore:ember_dawnstone_component
+  - wtwfacore:ember_dawnstone_component
+  - wtwfacore:ember_dawnstone_component
+  - wtwfacore:ember_dawnstone_component

@@ -1,0 +1,32 @@
+# 以太工具台（aetherworks:tool_station）
+# 文件顶层的 type 选择工艺；每条配方写在 recipes 列表下，以 “- ” 开头。
+# input 按槽位顺序列出五项，空槽写 '' 并保留位置。output 写产物，temperature 和 temperature_rate 分别写温度和温度变化率。
+# 带 NBT 的原料可写成物品 ID 紧接 SNBT，并用单引号包住整串；用对象写法时，partial: true 匹配指定字段，partial: false 精确匹配。
+# 可选 id 指定唯一的配方 ID，省略时自动生成。
+#
+# 条目示例（写在 recipes 下）
+# - input:
+#     - embers:stamper
+#     - embers:stamper
+#     - item: avaritia:singularity
+#       nbt: '{Id:"wtwfacore:bookshelf_singularity"}'
+#       partial: true
+#     - embers:stamp_base
+#     - embers:stamp_base
+#   output: wtwfacore:shattered_pages
+#   temperature: 2000
+#   temperature_rate: 20
+
+type: aetherworks:tool_station
+recipes:
+- input:
+  - embers:stamper
+  - embers:stamper
+  - item: avaritia:singularity
+    nbt: '{Id:"wtwfacore:bookshelf_singularity"}'
+    partial: true
+  - embers:stamp_base
+  - embers:stamp_base
+  output: wtwfacore:shattered_pages
+  temperature: 2000
+  temperature_rate: 20

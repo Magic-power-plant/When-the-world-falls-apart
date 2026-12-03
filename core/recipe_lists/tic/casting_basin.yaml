@@ -1,0 +1,20 @@
+# 匠魂铸造盆（tconstruct:casting_basin）
+# 文件顶层的 type 选择工艺；每条配方写在 recipes 列表下，以 “- ” 开头。
+# fluid 指定流体及 mB 数量。用 {fluid: 流体ID, amount: 90} 指定流体，或用 {tag: 标签ID, amount: 90} 指定标签。
+# result 或 output 写产物。可选 cast 写铸模，castConsumed 用 true / false 表示是否消耗铸模，coolingTime 为冷却时长（tick，默认 120）。
+# 可选 id 指定唯一的配方 ID，省略时自动生成。
+#
+# 条目示例（写在 recipes 下）
+# - coolingTime: 1800
+#   fluid:
+#     amount: 900
+#     fluid: wtwfacore:motlen_burn_sun
+#   result: wtwfacore:burn_sun_block
+
+type: tconstruct:casting_basin
+recipes:
+- coolingTime: 1800
+  fluid:
+    amount: 900
+    fluid: wtwfacore:motlen_burn_sun
+  result: wtwfacore:burn_sun_block

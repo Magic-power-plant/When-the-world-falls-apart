@@ -1,0 +1,261 @@
+# 余烬炼金（embers:alchemy）
+# 文件顶层的 type 选择工艺；每条配方写在 recipes 列表下，以 “- ” 开头。
+# tablet 写放在炼金台上的底材，inputs 列出其他原料，output 写产物。aspects 列出所需相位标签的 ID（省略 #）。
+# 物品原料使用标签时写成 '#命名空间:标签'。可选 requireTags 列出不带 # 的物品标签，全部非空时加载。
+# 可选 id 指定唯一的配方 ID，省略时自动生成。
+#
+# 条目示例（写在 recipes 下）
+# - aspects:
+#     - embers:aspectus/silver
+#     - embers:aspectus/dawnstone
+#   inputs:
+#     - '#forge:plates/steel'
+#     - '#forge:plates/ember_dawnstone'
+#     - '#forge:plates/spirit_silver'
+#     - '#embers:wildfire_core'
+#   output: wtwfacore:ember_dawnstone_component
+#   tablet: '#wtwfacore:simple_basic_component'
+#   requireTags:
+#     - forge:ingots/iron
+#     - forge:nuggets/iron
+
+type: embers:alchemy
+recipes:
+- aspects:
+  - embers:aspectus/silver
+  - embers:aspectus/dawnstone
+  inputs:
+  - '#forge:plates/steel'
+  - '#forge:plates/ember_dawnstone'
+  - '#forge:plates/spirit_silver'
+  - '#embers:wildfire_core'
+  output: wtwfacore:ember_dawnstone_component
+  tablet: '#wtwfacore:simple_basic_component'
+  requireTags:
+  - forge:ingots/iron
+  - forge:nuggets/iron
+- aspects:
+  - embers:aspectus/iron
+  inputs:
+  - '#forge:ingots/iron'
+  - '#forge:ingots/iron'
+  - '#forge:ingots/iron'
+  - '#forge:normal_stone'
+  output: wtwfacore:stone_iron_block
+  tablet: '#forge:deepslate'
+  requireTags:
+  - forge:ingots/iron
+  - forge:nuggets/iron
+- aspects:
+  - embers:aspectus/nightstone
+  - embers:aspectus/duskstone
+  inputs:
+  - '#forge:dusts/azure_neodymium'
+  - '#forge:dusts/azure_neodymium'
+  - '#forge:dusts/azure_neodymium'
+  - '#forge:ingots/nightstone'
+  output: alexscaves:azure_neodymium_ingot
+  tablet: '#forge:ingots/steel'
+  requireTags:
+  - forge:ingots/iron
+  - forge:nuggets/iron
+- aspects:
+  - embers:aspectus/nightstone
+  - embers:aspectus/duskstone
+  inputs:
+  - '#forge:dusts/scarlet_neodymium'
+  - '#forge:dusts/scarlet_neodymium'
+  - '#forge:dusts/scarlet_neodymium'
+  - '#forge:ingots/duskstone'
+  output: alexscaves:scarlet_neodymium_ingot
+  tablet: '#forge:ingots/steel'
+  requireTags:
+  - forge:ingots/iron
+  - forge:nuggets/iron
+- aspects:
+  - embers:aspectus/nightstone
+  - embers:aspectus/duskstone
+  inputs:
+  - '#forge:ingots/dawnstone'
+  - '#forge:ingots/duskstone'
+  - '#forge:ingots/nightstone'
+  output: wtwfacore:burn_sun_ingot
+  tablet: '#forge:ingots/ember_dawnstone'
+  requireTags:
+  - forge:ingots/iron
+  - forge:nuggets/iron
+- aspects:
+  - embers:aspectus/nightstone
+  - embers:aspectus/duskstone
+  inputs:
+  - '#forge:ingots/azure_neodymium'
+  - '#forge:ingots/scarlet_neodymium'
+  output: wtwfacore:ultra_neodymium_ingot
+  tablet: '#forge:ingots/stone_iron'
+  requireTags:
+  - forge:ingots/iron
+  - forge:nuggets/iron
+- aspects:
+  - embers:aspectus/nightstone
+  - embers:aspectus/duskstone
+  inputs:
+  - '#forge:dusts/source_gem'
+  output: wtwfacore:raw_source_gem_steel
+  tablet: '#forge:ingots/steel'
+  requireTags:
+  - forge:ingots/iron
+  - forge:nuggets/iron
+- aspects:
+  - embers:aspectus/nightstone
+  - embers:aspectus/duskstone
+  inputs:
+  - '#alexscaves:ferrouslime_ball'
+  - '#alexsmobs:banana_slug_slime'
+  - '#minecraft:magma_cream'
+  - '#forge:dusts/gold'
+  output: wtwfacore:purified_alloy_mass
+  tablet: '#forge:slag/crude_nether_alloy'
+  requireTags:
+  - forge:ingots/iron
+  - forge:nuggets/iron
+- aspects:
+  - embers:aspectus/nightstone
+  - embers:aspectus/duskstone
+  inputs:
+  - '#wtwfacore:metal_essence'
+  output: wtwfacore:energized_nether_alloy_crystal
+  tablet: '#forge:ingots/annealed_alloy'
+  requireTags:
+  - forge:ingots/iron
+  - forge:nuggets/iron
+- aspects:
+  - embers:aspectus/nightstone
+  - embers:aspectus/duskstone
+  inputs:
+  - '#forge:plates/source_gem_steel'
+  - '#forge:plates/source_gem_steel'
+  - '#forge:plates/source_gem_steel'
+  - '#forge:plates/source_gem_steel'
+  output: wtwfacore:source_gem_steel_machine_frame
+  tablet: '#wtwfacore:dawnstone_machine_frame'
+  requireTags:
+  - forge:ingots/iron
+  - forge:nuggets/iron
+- aspects:
+  - embers:aspectus/nightstone
+  - embers:aspectus/duskstone
+  - embers:aspectus/copper
+  - embers:aspectus/dawnstone
+  - embers:aspectus/lead
+  inputs:
+  - embers_extended:duskstone_ingot
+  - embers_extended:nightstone_ingot
+  - embers:dawnstone_ingot
+  - wtwfacore:burn_sun_ingot
+  - aetherworks:ingot_aether
+  output: wtwfacore:ember_essence
+  tablet: aetherworks:aether_pearl
+  requireTags:
+  - forge:ingots/iron
+  - forge:nuggets/iron
+- aspects:
+  - embers:aspectus/nightstone
+  - embers:aspectus/duskstone
+  - embers:aspectus/dawnstone
+  inputs:
+  - ae2:logic_processor
+  - ae2:logic_processor
+  - ae2:calculation_processor
+  - ae2:calculation_processor
+  - ae2:engineering_processor
+  - ae2:engineering_processor
+  output: wtwfacore:1k_storage_circuits_etched_substrate
+  tablet: wtwfacore:complex_processing_computer
+  requireTags:
+  - forge:ingots/iron
+  - forge:nuggets/iron
+- aspects:
+  - bloodmagic:reagentwater
+  - bloodmagic:reagentlava
+  - bloodmagic:reagentvoid
+  - bloodmagic:reagentgrowth
+  - bloodmagic:reagentfastminer
+  - bloodmagic:reagentmagnetism
+  - bloodmagic:reagentair
+  - bloodmagic:reagentbloodlight
+  - bloodmagic:reagentsight
+  - bloodmagic:reagentholding
+  - animus:reagentbuilder
+  - animus:reagentchains
+  - animus:reagentconsumption
+  - animus:reagentleach
+  - animus:reagentstorm
+  - animus:reagenttransposition
+  - animus:reagentboundlessnature
+  - animus:reagentequivalency
+  - animus:reagentfreesoul
+  - animus:reagentheavelywrath
+  - animus:reagentremendium
+  - animus:reagentreparare
+  - animus:reagenttemporaldominance
+  - animus:reagentfist
+  - animus:reagentcrimsonwill
+  inputs:
+  - botania:rune_water
+  - botania:rune_fire
+  - botania:rune_earth
+  - botania:rune_air
+  - botania:rune_spring
+  - botania:rune_summer
+  - botania:rune_autumn
+  - botania:rune_winter
+  - botania:rune_mana
+  - botania:rune_lust
+  - botania:rune_gluttony
+  - botania:rune_greed
+  - botania:rune_sloth
+  - botania:rune_wrath
+  - botania:rune_envy
+  - botania:rune_pride
+  - mythicbotany:asgard_rune
+  - mythicbotany:vanaheim_rune
+  - mythicbotany:alfheim_rune
+  - mythicbotany:midgard_rune
+  - mythicbotany:joetunheim_rune
+  - mythicbotany:muspelheim_rune
+  - mythicbotany:niflheim_rune
+  - mythicbotany:nidavellir_rune
+  - mythicbotany:helheim_rune
+  output: appbot:creative_mana_cell
+  tablet: botania:creative_pool
+- aspects:
+  - ars_nouveau:air_essence
+  - ars_nouveau:earth_essence
+  - ars_nouveau:fire_essence
+  - ars_nouveau:water_essence
+  - wtwfacore:tree_essence
+  - wtwfacore:metal_essence
+  inputs:
+  - wtwfacore:sky_essence
+  - wtwfacore:swords_essence
+  - wtwfacore:range_mountains_essence
+  - wtwfacore:vast_ocean_essence
+  - wtwfacore:inferno_essence
+  - wtwfacore:lush_forests_essence
+  output: arseng:creative_source_cell
+  tablet: ars_nouveau:creative_source_jar
+- aspects:
+  - embers:aspectus/nightstone
+  - embers:aspectus/duskstone
+  - embers:aspectus/dawnstone
+  inputs:
+  - wtwfacore:dawnstone_machine_frame
+  - wtwfacore:dawnstone_machine_frame
+  - wtwfacore:dawnstone_machine_frame
+  - wtwfacore:dawnstone_machine_frame
+  - wtwfacore:dawnstone_machine_frame
+  - wtwfacore:dawnstone_machine_frame
+  - wtwfacore:ember_dawnstone_component
+  - wtwfacore:ember_dawnstone_component
+  output: wtwfacore:dwarf_alchemy_cauldron_controller
+  tablet: embers:ember_injector

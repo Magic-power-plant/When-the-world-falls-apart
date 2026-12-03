@@ -1,0 +1,44 @@
+# 余烬冲压（embers:stamping）
+# 文件顶层的 type 选择工艺；每条配方写在 recipes 列表下，以 “- ” 开头。
+# stamp 写冲模，output 写产物；按需用 input 指定物品原料、fluid 指定流体（如 '90x #forge:molten_steel'）。
+# 可选 requireTags 列出需非空的物品标签，标签名省略 #；在 input、fluid 或 output 中引用标签时保留 # 并给整串加引号。
+# 顶层 variants 每个值生成一组配方；条目字符串中的 {variant} 替换为当前值，显式 id 也可使用它。
+# 可选 id 指定唯一的配方 ID，省略时自动生成。
+#
+# 条目示例（写在 recipes 下）
+# - input: '#forge:ingots/{variant}'
+#   output: '#forge:plates/{variant}'
+#   stamp: embers:plate_stamp
+
+type: embers:stamping
+variants:
+- aetherium
+- bronze
+- burn_sun
+- calorite
+- constantan
+- dawnstone
+- desh
+- dwarven_mithril
+- electrum
+- ember_dawnstone
+- enderium
+- gold
+- heavy
+- invar
+- lumium
+- netherite
+- nickel
+- ostrum
+- rose_gold
+- signalum
+- source_gem_steel
+- spirit_silver
+- steel
+- stone_iron
+- tin
+- ultra_neodymium
+recipes:
+- input: '#forge:ingots/{variant}'
+  output: '#forge:plates/{variant}'
+  stamp: embers:plate_stamp

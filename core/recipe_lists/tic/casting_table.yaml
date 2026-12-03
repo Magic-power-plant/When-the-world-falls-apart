@@ -1,0 +1,63 @@
+# 匠魂铸件台（tconstruct:casting_table）
+# 文件顶层的 type 选择工艺；每条配方写在 recipes 列表下，以 “- ” 开头。
+# fluid 指定流体及 mB 数量。用 {fluid: 流体ID, amount: 90} 指定流体，或用 {tag: 标签ID, amount: 90} 指定标签。
+# result 或 output 写产物。可选 cast 写铸模，castConsumed 用 true / false 表示是否消耗铸模，coolingTime 为冷却时长（tick，默认 120）。
+# 可选 id 指定唯一的配方 ID，省略时自动生成。
+#
+# 条目示例（写在 recipes 下）
+# - cast:
+#     tag: tconstruct:casts/multi_use/ingot
+#   castConsumed: false
+#   coolingTime: 200
+#   fluid:
+#     amount: 90
+#     fluid: wtwfacore:motlen_burn_sun
+#   result: wtwfacore:burn_sun_ingot
+
+type: tconstruct:casting_table
+recipes:
+- cast:
+    tag: tconstruct:casts/multi_use/ingot
+  castConsumed: false
+  coolingTime: 200
+  fluid:
+    amount: 90
+    fluid: wtwfacore:motlen_burn_sun
+  result: wtwfacore:burn_sun_ingot
+- cast:
+    tag: tconstruct:casts/single_use/ingot
+  castConsumed: true
+  coolingTime: 200
+  fluid:
+    amount: 90
+    fluid: wtwfacore:motlen_burn_sun
+  result: wtwfacore:burn_sun_ingot
+- cast:
+    item: tconstruct:seared_melter
+  castConsumed: true
+  coolingTime: 200
+  fluid:
+    amount: 900
+    fluid: wtwfacore:motlen_burn_sun
+  result: tconstruct:smeltery_controller
+- coolingTime: 200
+  fluid:
+    amount: 180
+    fluid: wtwfacore:alloy_catalytic_intermediate
+  result: wtwfacore:stable_alloy_casting_block
+- cast:
+    item: wtwfacore:calibrated_alloy_core
+  castConsumed: true
+  coolingTime: 200
+  fluid:
+    amount: 60
+    fluid: embers_extended:molten_debris
+  result: minecraft:netherite_ingot
+- cast:
+    item: wtwfacore:calibrated_alloy_core
+  castConsumed: true
+  coolingTime: 200
+  fluid:
+    amount: 60
+    fluid: tconstruct:molten_debris
+  result: minecraft:netherite_ingot

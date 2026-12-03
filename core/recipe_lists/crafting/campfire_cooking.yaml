@@ -1,0 +1,29 @@
+# 营火烹饪（minecraft:campfire_cooking）
+# 文件顶层的 type 选择工艺；每条配方写在 recipes 列表下，以 “- ” 开头。
+# input 为原料，output 为产物。可选 time 为烹饪时长（tick，默认 600），xp 为配方经验值（默认 0，可写小数）。
+# 可选 id 指定唯一的配方 ID，省略时自动生成。
+#
+# 条目示例（写在 recipes 下）
+# - output: wtwfacore:stone_iron_ingot
+#   input: wtwfacore:stone_iron_dust
+#   xp: 0.35
+#   time: 100
+
+type: minecraft:campfire_cooking
+recipes:
+- output: wtwfacore:stone_iron_ingot
+  input: wtwfacore:stone_iron_dust
+  xp: 0.35
+  time: 100
+- output: embers:caminite_brick
+  input: embers:caminite_blend
+  xp: 0.35
+  time: 100
+- output: embers:caminite_plate
+  input: embers:raw_caminite_plate
+  xp: 0.35
+  time: 100
+- output: embers:ingot_stamp
+  input: embers:raw_ingot_stamp
+  xp: 0.35
+  time: 100

@@ -1,23 +1,30 @@
 # 余烬炼金（embers:alchemy）
-# 文件顶层的 type 选择工艺；每条配方写在 recipes 列表下，以 “- ” 开头。
-# tablet 写放在炼金台上的底材，inputs 列出其他原料，output 写产物。aspects 列出所需相位标签的 ID（省略 #）。
-# 物品原料使用标签时写成 '#命名空间:标签'。可选 requireTags 列出不带 # 的物品标签，全部非空时加载。
-# 可选 id 指定唯一的配方 ID，省略时自动生成。
-#
-# 条目示例（写在 recipes 下）
+# 文件顶层键：
+#   type         必填。工艺 ID，本文件固定为 embers:alchemy，它决定下文可用的条目键。
+#   variants     可选。字符串列表；每个值会把条目字符串中的 {variant} 替换后生成一组配方，id 中同样可用。
+#   recipes      必填。配方条目列表，每条以 “- ” 开头。
+# 条目键：
+#   aspects      必填。所需相位标签列表，写 ID 时省略 #。
+#   inputs       必填。其他原料列表。
+#   tablet       必填。炼金台上的底材。
+#   output       必填。产物。
+#   requireTags  可选。需非空的物品标签列表，写 ID 时省略 #；全部非空时配方才加载。
+#   id           可选。唯一配方 ID；省略时按工艺和产物自动生成（冲突时依次追加 _2、_3），显式重复会报错。
+# 值写法：物品写 mod:item；标签写 '#mod:tag'（整个值加引号）；带 NBT 写 'mod:item{...}' 或对象 {item: mod:item, nbt: '{...}', partial: true}（输入可写 partial: false 表示精确匹配，产物不要写 partial）；产物可用 '2x mod:item' 数量前缀。
+# 示例：
 # - aspects:
 #     - embers:aspectus/silver
 #     - embers:aspectus/dawnstone
 #   inputs:
 #     - '#forge:plates/steel'
 #     - '#forge:plates/ember_dawnstone'
-#     - '#forge:plates/spirit_silver'
 #     - '#embers:wildfire_core'
-#   output: wtwfacore:ember_dawnstone_component
 #   tablet: '#wtwfacore:simple_basic_component'
+#   output: wtwfacore:ember_dawnstone_component
 #   requireTags:
 #     - forge:ingots/iron
 #     - forge:nuggets/iron
+#   id: wtwfacore:alchemy/ember_dawnstone_component_example
 
 type: embers:alchemy
 recipes:

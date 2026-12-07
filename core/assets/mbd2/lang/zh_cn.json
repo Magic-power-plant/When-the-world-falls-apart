@@ -1,0 +1,4 @@
+{
+  "item.mbd2.mbd_gadgets.multiblock_debugger.failure.error.not_controller": "这不是一个§c多方块控制器§r",
+  "mbd2.gui.editor.save_failed": "保存失败。项目文件未被更改。"
+}

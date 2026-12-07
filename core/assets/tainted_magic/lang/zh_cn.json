@@ -1,0 +1,13 @@
+{
+  "death.attack.tainted_magic.katana_slash": "%1$s被斩倒了",
+  "death.attack.tainted_magic.katana_slash.player": "%1$s被%2$s斩倒了",
+  "death.attack.tainted_magic.nightshade": "%1$s被颠茄夺去了生命",
+  "death.attack.tainted_magic.nightshade.player": "%1$s被%2$s的颠茄毒死了",
+  "entity.tainted_magic.dark_matter": "暗物质",
+  "entity.tainted_magic.diffusion": "暗物质扩散体",
+  "entity.tainted_magic.homing_shard": "追踪灵气碎片",
+  "subtitles.tainted_magic.primal_pull": "原初之刃：低语",
+  "subtitles.tainted_magic.primal_swing": "原初之刃：挥舞",
+  "subtitles.tainted_magic.shard": "灵气碎片：嗡鸣",
+  "subtitles.tainted_magic.shockwave": "激波爆发"
+}

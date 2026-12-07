@@ -1,0 +1,13 @@
+{
+  "hextrace.page.patterns.title": "信踪",
+  "hextrace.page.trace.0": "某操作用到拥有信踪的 iota 时，其信踪将复制给返回的 iota。Iota 同一时刻可拥有多个信踪。\n（下方仅是两则示例，信踪的绘制方法不只这两种）",
+  "hextrace.page.trace.1": "将相应信踪应用于栈顶 iota。",
+  "hexcasting.action.hextrace:trace": "应用信踪",
+  "text.autoconfig.hextrace.title": "咒法信踪（Hex Trace）配置",
+  "text.autoconfig.hextrace.category.client": "客户端",
+  "text.autoconfig.hextrace.category.server": "服务端",
+  "text.autoconfig.hextrace.option.client.dummyClientConfigOption.": "Dummy Client Config Option",
+  "text.autoconfig.hextrace.option.client.dummyClientConfigOption.@Tooltip": "This is an example of a client-side config option that accepts a boolean.",
+  "text.autoconfig.hextrace.option.server.dummyServerConfigOption.": "Dummy Server Config Option",
+  "text.autoconfig.hextrace.option.server.dummyServerConfigOption.@Tooltip": "This is an example of a server-side config option that accepts an integer."
+}

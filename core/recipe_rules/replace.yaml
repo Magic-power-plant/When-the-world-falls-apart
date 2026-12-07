@@ -166,3 +166,6 @@
     input: minecraft:lapis_lazuli
   input: minecraft:lapis_lazuli
   replacement: wtwfacore:source_matter_base
+- output: "#wtwfacore:construction"
+  input: "#twilightforest:uncrafting_ignores_cost"
+  replacement: "wtwfacore:stone_iron_rod"

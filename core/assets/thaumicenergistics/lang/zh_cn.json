@@ -1,0 +1,6 @@
+{
+  "thaumicenergistics.jade.assembler.vis_connected": "已连接",
+  "thaumicenergistics.jade.assembler.vis_disconnected": "未连接",
+  "thaumicenergistics.jade.assembler.vis_source": "源质来源：%s",
+  "thaumicenergistics.jade.suction_type": "吸力：%s"
+}

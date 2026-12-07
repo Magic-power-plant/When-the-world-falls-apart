@@ -1,0 +1,19 @@
+{
+  "item.sakuratinker.chaotic_ingot": "混沌金属",
+  "item.sakuratinker.chimera_gamma_contributors1": "§*蘑菇锭",
+  "item.sakuratinker.coalescence_matrix": "聚合矩阵",
+  "item.sakuratinker.draconic_ingot": "神龙金属",
+  "item.sakuratinker.embedding": "盔甲嵌板",
+  "item.sakuratinker.embedding_cast": "盔甲嵌板金质铸模",
+  "item.sakuratinker.embedding_red_sand_cast": "盔甲嵌板红沙铸模",
+  "item.sakuratinker.embedding_sand_cast": "盔甲嵌板沙子铸模",
+  "item.sakuratinker.wyvern_ingot": "飞龙金属",
+  "modifier.sakuratinker.battery_cell": "电池负载",
+  "modifier.sakuratinker.battery_cell.description": "使工具能够消耗能量以使用额外的攻击模式。",
+  "modifier.sakuratinker.battery_cell.flavor": "电力充足",
+  "modifier.sakuratinker.counter_attack": "反击",
+  "modifier.sakuratinker.counter_attack.description": "攻击会额外造成一次等同于原始命中的伤害。",
+  "modifier.sakuratinker.counter_attack.flavor": "痛苦加倍",
+  "pattern.sakuratinker.embedding": "嵌板",
+  "stat.sakuratinker.embedding": "盔甲嵌板"
+}

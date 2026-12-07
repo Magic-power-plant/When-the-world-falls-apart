@@ -5,10 +5,13 @@
 	group: "408E25382E8101E6"
 	id: "7827DFF68A614FB3"
 	order_index: 1
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
 	quests: [
 		{
 			id: "562C6BF0FFB1FEDB"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "393F74A482C03879"
@@ -21,6 +24,7 @@
 		{
 			dependencies: ["562C6BF0FFB1FEDB"]
 			id: "342A4C922A316010"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "757485EB1B07A0B9"
@@ -40,6 +44,7 @@
 		{
 			dependencies: ["562C6BF0FFB1FEDB"]
 			id: "0E3A0A8E019AE240"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "61A459EBB08B2670"
@@ -52,6 +57,7 @@
 		{
 			dependencies: ["0E3A0A8E019AE240"]
 			id: "046CDB6B0782A9B8"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "77962CA16ACFF895"
@@ -64,6 +70,7 @@
 		{
 			dependencies: ["0E3A0A8E019AE240"]
 			id: "58AF471037CC504D"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "74407D6B177AC64D"
@@ -76,6 +83,7 @@
 		{
 			dependencies: ["046CDB6B0782A9B8"]
 			id: "584CB49922E0A43B"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "2F79E674B675F9EE"
@@ -88,6 +96,7 @@
 		{
 			dependencies: ["58AF471037CC504D"]
 			id: "3112E453FB7A7EB0"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "451EA3F610FD1A28"
@@ -100,6 +109,7 @@
 		{
 			dependencies: ["5B15FE2DF5D00512"]
 			id: "6BD3974A5F7ADC8B"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "52D75463E2E61B49"
@@ -112,6 +122,7 @@
 		{
 			dependencies: ["5B15FE2DF5D00512"]
 			id: "62EC9D4F2B2C95D2"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "171252222A21324E"
@@ -124,6 +135,7 @@
 		{
 			dependencies: ["5B15FE2DF5D00512"]
 			id: "7D87096C55C8BC1B"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "2932F20EF0F19E9F"
@@ -136,6 +148,7 @@
 		{
 			dependencies: ["5B15FE2DF5D00512"]
 			id: "41B5633C4E89ACF9"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "4E5B20AD941CCF26"
@@ -148,6 +161,7 @@
 		{
 			dependencies: ["5B15FE2DF5D00512"]
 			id: "6AF419FED6E5E266"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "6CEF6D9EA4E671A5"
@@ -160,6 +174,7 @@
 		{
 			dependencies: ["5B15FE2DF5D00512"]
 			id: "4CC739D05DA273B2"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "33CBED4F5F826B35"
@@ -172,6 +187,7 @@
 		{
 			dependencies: ["562C6BF0FFB1FEDB"]
 			id: "5B15FE2DF5D00512"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "1E4B928844888B48"
@@ -187,6 +203,7 @@
 				"584CB49922E0A43B"
 			]
 			id: "645CCF6B65F1C34A"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [
 				{
@@ -219,6 +236,7 @@
 				"046CDB6B0782A9B8"
 			]
 			id: "2EA85D51038A5075"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "093BB61CAD44DF02"
@@ -231,6 +249,7 @@
 		{
 			dependencies: ["2EA85D51038A5075"]
 			id: "7BB7119D68017B27"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "05BE5861FC71E18F"
@@ -243,6 +262,7 @@
 		{
 			dependencies: ["7BB7119D68017B27"]
 			id: "79B9CF43731C09DE"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "5844A81BE41A8E4E"
@@ -255,6 +275,7 @@
 		{
 			dependencies: ["7BB7119D68017B27"]
 			id: "2B76219BDFAAC9AF"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "4CBA2411B6FA91BA"
@@ -267,6 +288,7 @@
 		{
 			dependencies: ["7BB7119D68017B27"]
 			id: "19D061E8CA69DF7E"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "037A7A3CC2403E3E"
@@ -279,6 +301,7 @@
 		{
 			dependencies: ["7BB7119D68017B27"]
 			id: "4704824BB6AAE5E7"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "10AE0FE15234FCF5"
@@ -291,6 +314,7 @@
 		{
 			dependencies: ["7BB7119D68017B27"]
 			id: "7743A90D8E65E3EF"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "40B53FB2ABA1EE6A"
@@ -303,6 +327,7 @@
 		{
 			dependencies: ["2EA85D51038A5075"]
 			id: "47C94390B44B47A6"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "5ED40E6D99A33DB2"
@@ -316,6 +341,7 @@
 		{
 			dependencies: ["47C94390B44B47A6"]
 			id: "220BC3A7AE6BD1CA"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "29792EF0428B73BD"
@@ -328,6 +354,7 @@
 		{
 			dependencies: ["47C94390B44B47A6"]
 			id: "61EB4CF5453AC0B8"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "389BF9EB0071AFE9"
@@ -340,6 +367,7 @@
 		{
 			dependencies: ["47C94390B44B47A6"]
 			id: "3A8BE562648D87F2"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "7CA28F4337A9CEBA"
@@ -352,6 +380,7 @@
 		{
 			dependencies: ["47C94390B44B47A6"]
 			id: "105E7A9F8D226E25"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "44EBA2AF62FC4726"
@@ -364,6 +393,7 @@
 		{
 			dependencies: ["47C94390B44B47A6"]
 			id: "1459DE55023CEDCA"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "6BD1923D92CB07D7"
@@ -376,6 +406,7 @@
 		{
 			dependencies: ["47C94390B44B47A6"]
 			id: "3A7132B964D2DBA1"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "1D751CBF349E0A18"
@@ -388,6 +419,7 @@
 		{
 			dependencies: ["47C94390B44B47A6"]
 			id: "23439669D1563A0E"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "6E879E4E7F620337"
@@ -400,6 +432,7 @@
 		{
 			dependencies: ["47C94390B44B47A6"]
 			id: "0F276342FAC5C292"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "1D240A08C5E3A7F5"
@@ -412,6 +445,7 @@
 		{
 			dependencies: ["47C94390B44B47A6"]
 			id: "0434E2BA4AB0FA58"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "045044A9A3E9DF25"
@@ -424,6 +458,7 @@
 		{
 			dependencies: ["47C94390B44B47A6"]
 			id: "0DB66BB05404F8D7"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "69E890E06037606F"
@@ -436,6 +471,7 @@
 		{
 			dependencies: ["47C94390B44B47A6"]
 			id: "5F50E13E01DE7947"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "11DE6CFEFB1945C8"
@@ -448,6 +484,7 @@
 		{
 			dependencies: ["47C94390B44B47A6"]
 			id: "6891264D6C18F0B0"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "409A2002631540D3"
@@ -460,6 +497,7 @@
 		{
 			dependencies: ["47C94390B44B47A6"]
 			id: "7C88B1DCB2047304"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "027CCBA71F8005F4"
@@ -472,6 +510,7 @@
 		{
 			dependencies: ["47C94390B44B47A6"]
 			id: "39C41088421C180F"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "4D10910CAA1E1D1B"
@@ -484,6 +523,7 @@
 		{
 			dependencies: ["47C94390B44B47A6"]
 			id: "71F661BCA7E37BD3"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "135E8126B1D9566C"
@@ -496,6 +536,7 @@
 		{
 			dependencies: ["47C94390B44B47A6"]
 			id: "52A80A969A5EE725"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "71ECB2AE37B0EA01"
@@ -508,6 +549,7 @@
 		{
 			dependencies: ["47C94390B44B47A6"]
 			id: "1B070E5E829C4451"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "1A3EB44103F7D484"
@@ -520,6 +562,7 @@
 		{
 			dependencies: ["47C94390B44B47A6"]
 			id: "651FAC1A3EBF4DAE"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "0F8075B8517A7076"
@@ -532,6 +575,7 @@
 		{
 			dependencies: ["645CCF6B65F1C34A"]
 			id: "091E8CE353163075"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "409F8928A0C011A0"
@@ -544,6 +588,7 @@
 		{
 			dependencies: ["091E8CE353163075"]
 			id: "6E4C9CA2183EC4C8"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "79002A08987CC79B"
@@ -556,6 +601,7 @@
 		{
 			dependencies: ["091E8CE353163075"]
 			id: "1787DBC70A1D6592"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "4525C7F33B4AC8AE"
@@ -571,6 +617,7 @@
 				"58AF471037CC504D"
 			]
 			id: "2D1B317EAF479159"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "344ED42DA5884399"
@@ -583,6 +630,7 @@
 		{
 			dependencies: ["1787DBC70A1D6592"]
 			id: "138318C6F4F62B14"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "41501060B16F901F"
@@ -595,6 +643,7 @@
 		{
 			dependencies: ["138318C6F4F62B14"]
 			id: "1BAB00C9B267DDAB"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "126F537A452E9D0B"
@@ -607,6 +656,7 @@
 		{
 			dependencies: ["5F7B2F66F3D471A7"]
 			id: "36490E1FC422B2A3"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "681754B59B1692AA"
@@ -619,6 +669,7 @@
 		{
 			dependencies: ["36490E1FC422B2A3"]
 			id: "514073EFE800F20B"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "0A2088D41012D260"
@@ -631,6 +682,7 @@
 		{
 			dependencies: ["1BAB00C9B267DDAB"]
 			id: "438F1628A10FB7C0"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "1C3DB9ABDB2BA898"
@@ -643,6 +695,7 @@
 		{
 			dependencies: ["1BAB00C9B267DDAB"]
 			id: "219194D8AE1E3D47"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "47D3256D3041E299"
@@ -655,6 +708,7 @@
 		{
 			dependencies: ["1BAB00C9B267DDAB"]
 			id: "0D06534DD8FFBE7A"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "0D03BB6913A733E3"
@@ -667,6 +721,7 @@
 		{
 			dependencies: ["35908BC391262C94"]
 			id: "5F7B2F66F3D471A7"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "28C42FE880873D9D"
@@ -683,6 +738,7 @@
 				"0D06534DD8FFBE7A"
 			]
 			id: "35908BC391262C94"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "3DD0A87D654336C8"
@@ -695,6 +751,7 @@
 		{
 			dependencies: ["514073EFE800F20B"]
 			id: "5323902E03755828"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "1300B064772501AB"
@@ -707,6 +764,7 @@
 		{
 			dependencies: ["5323902E03755828"]
 			id: "7327837A8F3458DD"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "39A7ABE8A64F9D68"
@@ -718,6 +776,7 @@
 		}
 		{
 			id: "516B58A3E07DC22C"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				icon: "minecraft:beacon"
@@ -736,6 +795,7 @@
 				"516B58A3E07DC22C"
 			]
 			id: "48A0779FCC8A20B1"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "62AF2701F8395C36"
@@ -754,6 +814,7 @@
 		{
 			dependencies: ["48A0779FCC8A20B1"]
 			id: "5FE4C2287FDBF904"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "0DA560359A2AFB36"
@@ -766,6 +827,7 @@
 		{
 			dependencies: ["5FE4C2287FDBF904"]
 			id: "44EC75E4482C5289"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "35F41B0CAF7F7858"
@@ -778,6 +840,7 @@
 		{
 			dependencies: ["5FE4C2287FDBF904"]
 			id: "286128089D2A1721"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "002B84E291345D77"
@@ -790,6 +853,7 @@
 		{
 			dependencies: ["44EC75E4482C5289"]
 			id: "068AE2EC4C7595DD"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "3CDC39EA28E05163"
@@ -802,6 +866,7 @@
 		{
 			dependencies: ["286128089D2A1721"]
 			id: "29B64DA2C5A07C86"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "6E3EE9641C408478"
@@ -817,6 +882,7 @@
 				"068AE2EC4C7595DD"
 			]
 			id: "0F50E1968770D74C"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "1878DD94500A02D2"
@@ -829,6 +895,7 @@
 		{
 			dependencies: ["7DB7BCC78B2C884B"]
 			id: "143F1DC4B5641573"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "73702385B6B01C63"
@@ -841,6 +908,7 @@
 		{
 			dependencies: ["0F50E1968770D74C"]
 			id: "7DB7BCC78B2C884B"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "3B8E905BDF9A8A6E"
@@ -859,6 +927,7 @@
 		{
 			dependencies: ["584CB49922E0A43B"]
 			id: "41FCD3C94C4CE2D8"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "6FB0CC6E4EB74ED9"
@@ -872,6 +941,7 @@
 		{
 			dependencies: ["143F1DC4B5641573"]
 			id: "4F67D5EFF7F9852F"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "50AECC19745CBCB0"
@@ -884,6 +954,7 @@
 		{
 			dependencies: ["5B15FE2DF5D00512"]
 			id: "7566D66A35DC787F"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "50BE409828D77706"
@@ -896,6 +967,7 @@
 		{
 			dependencies: ["7566D66A35DC787F"]
 			id: "69350D59E89535B0"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "426FA5262AE55CBD"
@@ -908,6 +980,7 @@
 		{
 			dependencies: ["7566D66A35DC787F"]
 			id: "0A8EF646CA0FA670"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "2C3B2348930E9C3C"
@@ -920,6 +993,7 @@
 		{
 			dependencies: ["7566D66A35DC787F"]
 			id: "3407E4C13CA5B3BA"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "533C532978276AFF"
@@ -932,6 +1006,7 @@
 		{
 			dependencies: ["7566D66A35DC787F"]
 			id: "7DDB49D5E53E2C35"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "1C35A83239296BFE"
@@ -944,6 +1019,7 @@
 		{
 			dependencies: ["7566D66A35DC787F"]
 			id: "465730C376132668"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "70E88B6CE03590DE"
@@ -956,6 +1032,7 @@
 		{
 			dependencies: ["7566D66A35DC787F"]
 			id: "741C8BF4EC98A85F"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "78873F9E8FD361DA"
@@ -968,6 +1045,7 @@
 		{
 			dependencies: ["7566D66A35DC787F"]
 			id: "35C123753E3FA081"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "53BB6B1F50655870"
@@ -980,6 +1058,7 @@
 		{
 			dependencies: ["7566D66A35DC787F"]
 			id: "552AAA70554276F6"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "03F21C8793E74735"
@@ -992,6 +1071,7 @@
 		{
 			dependencies: ["7566D66A35DC787F"]
 			id: "2EFE890ADA9CA88E"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "212A16C21E1215F3"
@@ -1004,6 +1084,7 @@
 		{
 			dependencies: ["7566D66A35DC787F"]
 			id: "19CD23B070EF1FA2"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "41BED1401B01934A"
@@ -1016,6 +1097,7 @@
 		{
 			dependencies: ["7566D66A35DC787F"]
 			id: "7E5044A94A3DA083"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "23893645D3BC7EAB"
@@ -1028,6 +1110,7 @@
 		{
 			dependencies: ["7566D66A35DC787F"]
 			id: "28E54E1A31105A0D"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "217D1AE777771411"
@@ -1040,6 +1123,7 @@
 		{
 			dependencies: ["7566D66A35DC787F"]
 			id: "527B25042961EF29"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "735255C3EEFDFFAE"
@@ -1052,6 +1136,7 @@
 		{
 			dependencies: ["7566D66A35DC787F"]
 			id: "78888D3618F15E33"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "65A1ED872A3D633D"
@@ -1064,6 +1149,7 @@
 		{
 			dependencies: ["7566D66A35DC787F"]
 			id: "21A7C773A3378BF9"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "4FFEA98288BA3AAE"
@@ -1076,6 +1162,7 @@
 		{
 			dependencies: ["7566D66A35DC787F"]
 			id: "3BB91A74BD99640A"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "0B2C3CD11184B483"
@@ -1088,6 +1175,7 @@
 		{
 			dependencies: ["5B15FE2DF5D00512"]
 			id: "50F63DAA3D14ACF5"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "1B4EEC3ADBC631AA"
@@ -1100,6 +1188,7 @@
 		{
 			dependencies: ["50F63DAA3D14ACF5"]
 			id: "568153B479242EB4"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "0B1CC69BAD1B4C8B"
@@ -1112,6 +1201,7 @@
 		{
 			dependencies: ["50F63DAA3D14ACF5"]
 			id: "32CD7244196D8B7C"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "3250D919463F4EF5"
@@ -1124,6 +1214,7 @@
 		{
 			dependencies: ["50F63DAA3D14ACF5"]
 			id: "0DD32690E4DAC14E"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "7034960889F41DA4"
@@ -1136,6 +1227,7 @@
 		{
 			dependencies: ["50F63DAA3D14ACF5"]
 			id: "213EA3A9B8E1975D"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "2E99253EE52D6D5E"
@@ -1148,6 +1240,7 @@
 		{
 			dependencies: ["50F63DAA3D14ACF5"]
 			id: "63D739040C9D0594"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "6132CADEFA71B2BE"
@@ -1160,6 +1253,7 @@
 		{
 			dependencies: ["50F63DAA3D14ACF5"]
 			id: "1D0B55BE71868E31"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "5687C2CC98D89E38"
@@ -1172,6 +1266,7 @@
 		{
 			dependencies: ["50F63DAA3D14ACF5"]
 			id: "4B9F785F2F0C56F0"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "38BAF149D702D705"
@@ -1184,6 +1279,7 @@
 		{
 			dependencies: ["50F63DAA3D14ACF5"]
 			id: "2C9A310AEF5B088D"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "0EC0E0A399E84791"
@@ -1196,6 +1292,7 @@
 		{
 			dependencies: ["50F63DAA3D14ACF5"]
 			id: "3FAA7E287B098D00"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "6C476AC616A0A639"
@@ -1208,6 +1305,7 @@
 		{
 			dependencies: ["50F63DAA3D14ACF5"]
 			id: "025B3E746776AAF2"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "71BE59EA8A406997"
@@ -1220,6 +1318,7 @@
 		{
 			dependencies: ["50F63DAA3D14ACF5"]
 			id: "36F5F15BAFFB9654"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "00E16BCBA39DA0A8"
@@ -1232,6 +1331,7 @@
 		{
 			dependencies: ["50F63DAA3D14ACF5"]
 			id: "2BEC800067AA821D"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "324F3FDF91549A0F"
@@ -1244,6 +1344,7 @@
 		{
 			dependencies: ["50F63DAA3D14ACF5"]
 			id: "0F65F770473E1AAA"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "570C220C74C3D985"
@@ -1256,6 +1357,7 @@
 		{
 			dependencies: ["50F63DAA3D14ACF5"]
 			id: "41E4419619B2C847"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "73A0E4FD109BFF31"
@@ -1268,6 +1370,7 @@
 		{
 			dependencies: ["50F63DAA3D14ACF5"]
 			id: "3F2827E8E26FE2FC"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "1FD895DAA9C2B7F0"
@@ -1280,6 +1383,7 @@
 		{
 			dependencies: ["50F63DAA3D14ACF5"]
 			id: "767676D391AF0482"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "225BA600A3081E21"
@@ -1292,6 +1396,7 @@
 		{
 			dependencies: ["50F63DAA3D14ACF5"]
 			id: "411E8232CC887A6F"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "45CBB330C46A13F7"
@@ -1304,6 +1409,7 @@
 		{
 			dependencies: ["50F63DAA3D14ACF5"]
 			id: "04632E05E14E4751"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "7020C8E5B4C81CDD"
@@ -1316,6 +1422,7 @@
 		{
 			dependencies: ["50F63DAA3D14ACF5"]
 			id: "33F84D8B8E3AFEE4"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "017AF43D68A16561"
@@ -1328,6 +1435,7 @@
 		{
 			dependencies: ["50F63DAA3D14ACF5"]
 			id: "64FE784646647B9C"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "6E0259A994938B7C"
@@ -1340,6 +1448,7 @@
 		{
 			dependencies: ["50F63DAA3D14ACF5"]
 			id: "658BF24823413CE9"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
 				id: "3776FBCBE579A2DD"

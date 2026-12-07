@@ -1,0 +1,18 @@
+{
+  "block.irons_spellbooks.trial_spawner": "魔法刷怪笼",
+  "block.irons_spellbooks.vault": "魔法宝库",
+  "commands.irons_spellbooks.config.cant_override": "配置%s已存在。请删除该文件，或在命令中添加\"override\"以继续。",
+  "commands.irons_spellbooks.generic.create_file": "已成功创建文件%s",
+  "commands.irons_spellbooks.generic.unknown_spell": "未知的法术ID：%s",
+  "death.attack.irons_spellbooks.throw": "%1$s被%2$s杀死了",
+  "death.attack.irons_spellbooks.throw.item": "%1$s被%2$s投掷的%3$s杀死了",
+  "effect.irons_spellbooks.ice_spider_lure": "冰蜘蛛引诱",
+  "effect.irons_spellbooks.ice_spider_lure.description": "效果结束时将生成一只冰蜘蛛并前来猎杀你",
+  "fluid_type.irons_spellbooks.ice_spider_pheromone": "冰蜘蛛信息素",
+  "item.irons_spellbooks.ice_spider_pheromones": "冰蜘蛛信息素",
+  "item.irons_spellbooks.music_disc_dead_king_lullaby.desc": "Caner Crebes - 国王的摇篮曲",
+  "item.irons_spellbooks.music_disc_flame_still_burns.desc": "Caner Crebes - 烈焰仍在燃烧",
+  "item.irons_spellbooks.music_disc_whispers_of_ice": "音乐唱片",
+  "item.irons_spellbooks.music_disc_whispers_of_ice.desc": "Caner Crebes - 冰之低语",
+  "jukebox_song.irons_spellbooks.whispers_of_ice": "Caner Crebes - 冰之低语"
+}

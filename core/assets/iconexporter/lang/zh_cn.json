@@ -1,0 +1,8 @@
+{
+  "_comment": "通用",
+  "gui.itemexporter.error": "导出时出错",
+  "gui.itemexporter.finished": "导出完成",
+  "gui.itemexporter.metadata_export.success": "已将元数据文件导出至 %s",
+  "gui.itemexporter.name": "图标导出器",
+  "gui.itemexporter.status": "正在渲染 %s / %s"
+}

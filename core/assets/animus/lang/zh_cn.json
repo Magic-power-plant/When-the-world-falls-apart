@@ -643,5 +643,18 @@
   "jei.animus.sanguine_scroll.title.imbued": "血色卷轴 (灌注)",
   "jei.animus.sanguine_scroll.title.demon": "血色卷轴 (恶魔)",
   "jei.animus.sanguine_scroll.title.ethereal": "血色卷轴 (悬幽)",
-  "jei.animus.sanguine_scroll.desc": "*LP 因法术而异"
+  "jei.animus.sanguine_scroll.desc": "*LP 因法术而异",
+  "commands.animus.fillgem.not_gem": "你必须手持一块酒石宝石！",
+  "commands.animus.fillgem.success": "已将宝石填充至%s点意志",
+  "commands.animus.fillwill.success": "已将区块填充为%s点意志",
+  "commands.animus.gemtype.not_gem": "你必须手持一块酒石宝石！",
+  "commands.animus.gemtype.success": "已将宝石类型设为%s",
+  "commands.animus.getlp.success": "当前LP：%s",
+  "commands.animus.setlp.success": "已将LP设为%s",
+  "guide.animus.category.commands": "命令",
+  "guide.animus.entry.commands": "管理员命令",
+  "ritual.animus.boundless_skies.no_effect": "仪式没有产生效果！",
+  "ritual.animus.boundless_skies.success": "天空在你眼前展开，你感到身轻如羽！",
+  "ritual.animus.enhancement.no_enchantments": "此物品没有可供强化的附魔！",
+  "tooltip.animus.blood_enhanced": "血液强化（+1）"
 }

@@ -1,0 +1,17 @@
+{
+  "embers.research.page.aw.aether_plate": "天华镶板",
+  "embers.research.page.aw.aether_plate.desc": "当身体长时间接触大量天华时，会变得十分危险，而如果你想用它来打造盔甲，这显然并不理想。你能想出的最佳折中方案，是为你现有的盔甲加装装甲嵌板，每级可提升你总护甲值与盔甲韧性10%。",
+  "embers.research.page.aw.aether_plate.title": "与板甲相差无几",
+  "embers.research.page.aw.moon_harvester_4.desc": "你绘制了一份简单的示意图，以帮助自己将建造方式具象化。",
+  "embers.research.page.aw.shield": "天华盾牌",
+  "embers.research.page.aw.shield.desc": "作为远程防御的巅峰之作，天华盾牌在格挡时会生成一道守护，将所有来袭的弹射物反弹回它们来的地方，代价是消耗少量余烬与耐久度。然而，某些类型的弹射物可以突破盾牌的力量，例如高度集中的余烬射线。",
+  "embers.research.page.aw.shield.title": "坚毅的守护",
+  "embers.tooltip.augment.aetherworks.aetherial_plating": "天华强化的%s",
+  "item.aetherworks.aether_shield": "§c天华盾牌",
+  "item.aetherworks.aetherial_plating": "天华镶板",
+  "item.aetherworks.shield_core": "天华盾核",
+  "item.aetherworks.shield_core_crude": "粗制天华盾核",
+  "item.aetherworks.shield_core_infused": "灌注天华盾核",
+  "subtitles.aetherworks.item.aethershield.lower": "天华盾牌放下",
+  "subtitles.aetherworks.item.aethershield.raise": "天华盾牌举起"
+}

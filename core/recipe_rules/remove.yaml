@@ -384,6 +384,9 @@ ids:
 - eidolon:worktable
 - eidolon:wooden_altar
 - minecraft:wooden_axe
+- eidolon:arcane_gold_ingot_alchemy
+- eidolon:planter
+- eidolon:death_essence
 outputs:
 - twilightforest:uncrafting_table
 - '#goety:chests'

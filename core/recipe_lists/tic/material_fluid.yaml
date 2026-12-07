@@ -1,14 +1,21 @@
 # 匠魂材料流体（tconstruct:material_fluid）
-# 文件顶层的 type 选择工艺；每条配方写在 recipes 列表下，以 “- ” 开头。
-# fluid 写流体及用量，例如 {fluid: wtwfacore:motlen_burn_sun, amount: 90}，amount 单位为 mB。temperature 写温度，output 填匠魂材料 ID。
-# 可选 id 指定唯一的配方 ID，省略时自动生成。
-#
-# 条目示例（写在 recipes 下）
+# 文件顶层键：
+#   type         必填。工艺 ID，本文件固定为 tconstruct:material_fluid，它决定下文可用的条目键。
+#   variants     可选。字符串列表；每个值会把条目字符串中的 {variant} 替换后生成一组配方，id 中同样可用。
+#   recipes      必填。配方条目列表，每条以 “- ” 开头。
+# 条目键：
+#   fluid        必填。流体及 mB 数量。
+#   temperature  必填。流体温度。
+#   output       必填。匠魂材料 ID（不是物品 ID）。
+#   id           可选。唯一配方 ID；省略时按工艺和产物自动生成（冲突时依次追加 _2、_3），显式重复会报错。
+# 流体写法：'90x mod:fluid' 或 '90x #mod:tag'（数量单位 mB），也可写 {fluid: mod:fluid, amount: 90} 或 {tag: mod:tag, amount: 90}。
+# 示例：
 # - fluid:
 #     amount: 90
 #     fluid: wtwfacore:motlen_burn_sun
 #   temperature: 800
 #   output: wtwfacore:burn_sun
+#   id: wtwfacore:material_fluid/burn_sun_example
 
 type: tconstruct:material_fluid
 recipes:

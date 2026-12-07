@@ -1,0 +1,23 @@
+{
+  "config.tinkerslevellingaddon.general.slots.staff_slot_type_order": "法杖强化槽类型顺序",
+  "config.tinkerslevellingaddon.general.slots.staff_slot_type_random_pool": "随机法杖强化槽类型池",
+  "config.tinkerslevellingaddon.general.staff_slot_gaining_method": "法杖强化槽获取方法",
+  "config.tinkerslevellingaddon.general.staff_stat_gaining_method": "法杖属性获取方法",
+  "config.tinkerslevellingaddon.general.stats.staff_stat_type_order": "法杖属性类型顺序",
+  "config.tinkerslevellingaddon.general.stats.staff_stat_type_random_pool": "随机法杖属性类型池",
+  "config.tinkerslevellingaddon.levelling.blocking_damage": "格挡伤害",
+  "config.tinkerslevellingaddon.levelling.bonking": "敲击",
+  "config.tinkerslevellingaddon.levelling.damage_blocked": "抵消伤害",
+  "config.tinkerslevellingaddon.levelling.firestarter": "引火",
+  "config.tinkerslevellingaddon.levelling.flamewake": "烈焰足迹",
+  "config.tinkerslevellingaddon.levelling.flinging": "弹射",
+  "config.tinkerslevellingaddon.levelling.flying": "飞行",
+  "config.tinkerslevellingaddon.levelling.flying_time": "飞行时间",
+  "config.tinkerslevellingaddon.levelling.frost_walker": "冰霜行者",
+  "config.tinkerslevellingaddon.levelling.glowing": "发光",
+  "config.tinkerslevellingaddon.levelling.path_maker": "铺路",
+  "config.tinkerslevellingaddon.levelling.plowing": "耕地",
+  "config.tinkerslevellingaddon.levelling.snowdrift": "雪堆",
+  "config.tinkerslevellingaddon.levelling.springing": "弹跳",
+  "config.tinkerslevellingaddon.levelling.warping": "传送"
+}

@@ -1,15 +1,27 @@
 # 余烬灌注（embers_extended:ember_infusing）
-# 文件顶层的 type 选择工艺；每条配方写在 recipes 列表下，以 “- ” 开头。
-# emberCost 写余烬消耗，recipeTime 写加工时长（tick）。物品用 input / output，流体用 fluid / fluidO（末尾为大写字母 O）。
-# 按配方填写实际用到的输入和输出。流体简写为 '30x wtwfacore:molten_spirit_silver'，数量单位为 mB。
-# 可选 id 指定唯一的配方 ID，省略时自动生成。
-#
-# 条目示例（写在 recipes 下）
+# 文件顶层键：
+#   type        必填。工艺 ID，本文件固定为 embers_extended:ember_infusing，它决定下文可用的条目键。
+#   variants    可选。字符串列表；每个值会把条目字符串中的 {variant} 替换后生成一组配方，id 中同样可用。
+#   recipes     必填。配方条目列表，每条以 “- ” 开头。
+# 条目键：
+#   emberCost   必填。余烬消耗。
+#   recipeTime  必填。加工时长（tick）。
+#   input       可选。物品输入。
+#   output      可选。物品输出。
+#   fluid       可选。流体输入。
+#   fluidO      可选。流体输出，末尾是大写字母 O。
+#   id          可选。唯一配方 ID；省略时按工艺和产物自动生成（冲突时依次追加 _2、_3），显式重复会报错。
+# 按配方填写实际用到的输入输出；output、fluidO、input 至少写一个，用于生成省略 id 时的默认名字。
+# 值写法：物品写 mod:item；标签写 '#mod:tag'（整个值加引号）；带 NBT 写 'mod:item{...}' 或对象 {item: mod:item, nbt: '{...}', partial: true}（输入可写 partial: false 表示精确匹配，产物不要写 partial）；产物可用 '2x mod:item' 数量前缀。
+# 流体写法：'90x mod:fluid' 或 '90x #mod:tag'（数量单位 mB），也可写 {fluid: mod:fluid, amount: 90} 或 {tag: mod:tag, amount: 90}。
+# 示例：
 # - input: embers:ember_shard
 #   output: wtwfacore:omni_aspectus
 #   fluid: 30x wtwfacore:molten_spirit_silver
+#   fluidO: 10x embers:soul_crude
 #   emberCost: 1000
 #   recipeTime: 100
+#   id: wtwfacore:ember_infusing/omni_aspectus_example
 
 type: embers_extended:ember_infusing
 recipes:

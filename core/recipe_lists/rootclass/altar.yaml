@@ -1,10 +1,19 @@
 # 祭坛仪式（rootsclassic:ritual）
-# 文件顶层的 type 选择工艺；每条配方写在 recipes 列表下，以 “- ” 开头。
-# effect 写仪式效果 ID，level 写等级，color 写带引号的十六进制颜色，如 '#35f836'。
-# ingredients 列出祭坛原料，incenses 可选，列出熏香。按仪式效果用 result 指定产物或用 entity 指定实体 ID。
-# 可选 id 指定唯一的配方 ID，省略时自动生成。
-#
-# 条目示例（写在 recipes 下）
+# 文件顶层键：
+#   type         必填。工艺 ID，本文件固定为 rootsclassic:ritual，它决定下文可用的条目键。
+#   variants     可选。字符串列表；每个值会把条目字符串中的 {variant} 替换后生成一组配方，id 中同样可用。
+#   recipes      必填。配方条目列表，每条以 “- ” 开头。
+# 条目键：
+#   effect       必填。仪式效果 ID。
+#   level        必填。仪式等级。
+#   color        必填。十六进制颜色，如 '#35f836'，整串加引号。
+#   ingredients  必填。祭坛原料列表。
+#   incenses     可选。熏香列表，默认不加熏香。
+#   result       可选。crafting 等仪式产出的物品。
+#   entity       可选。summoning 等仪式生成的实体 ID。
+#   id           可选。唯一配方 ID；省略时按工艺和产物自动生成（冲突时依次追加 _2、_3），显式重复会报错。
+# 值写法：物品写 mod:item；标签写 '#mod:tag'（整个值加引号）；带 NBT 写 'mod:item{...}' 或对象 {item: mod:item, nbt: '{...}', partial: true}（输入可写 partial: false 表示精确匹配，产物不要写 partial）；产物可用 '2x mod:item' 数量前缀。
+# 示例：
 # - effect: rootsclassic:crafting
 #   level: 0
 #   color: '#35f836'
@@ -12,7 +21,10 @@
 #     - wtwfacore:root_wrapped_invar_machine_frame
 #     - minecraft:iron_bars
 #     - minecraft:campfire
+#   incenses:
+#     - eidolon:offering_incense
 #   result: rootsclassic:brazier
+#   id: wtwfacore:ritual/brazier_example
 
 type: rootsclassic:ritual
 recipes:

@@ -1,0 +1,10 @@
+{
+  "text.crafting_station.error": "错误的配方%s，有关详细信息，请参阅日志",
+  "title.crafting_station": "合成站",
+  "block.craftingstation.crafting_station_slab": "台阶型合成站",
+  "block.craftingstation.crafting_station": "合成站",
+  "text.crafting_station.clear": "清空合成网格",
+  "text.crafting_station.connected_resources.false": "使用相连资源：否",
+  "text.crafting_station.connected_resources.true": "使用相连资源：是",
+  "text.crafting_station.jei_nopull_output": "此容器中存在锁定的槽位！\nJEI 无法再从仅输出的槽位（例如熔炉的输出槽）中提取资源。\n\n请将这些物品移至普通存储槽位后再使用！"
+}

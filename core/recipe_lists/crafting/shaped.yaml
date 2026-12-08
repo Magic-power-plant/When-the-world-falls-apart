@@ -1,18 +1,25 @@
 # 工作台有序合成（minecraft:shaped）
-# 文件顶层的 type 选择工艺；每条配方写在 recipes 列表下，以 “- ” 开头。
-# pattern 最多三行三列，各行等宽；用引号保留空格，每个空格代表一个空槽。key 把每个非空字符映射到物品或带引号的标签。
-# output 写产物。若原料中含工具，可用 keep 保留它，或用 damage: {item: 工具ID, amount: 1} 扣除耐久。
-# 可选 id 指定唯一的配方 ID，省略时自动生成。
-#
-# 条目示例（写在 recipes 下）
-# - output: minecraft:crafting_table
-#   pattern:
-#     - 'pp '
-#     - 'll '
-#     - '   '
+# 文件顶层键：
+#   type      必填。工艺 ID，本文件固定为 minecraft:shaped，它决定下文可用的条目键。
+#   variants  可选。字符串列表；每个值会把条目字符串中的 {variant} 替换后生成一组配方，id 中同样可用。
+#   recipes   必填。配方条目列表，每条以 “- ” 开头。
+# 条目键：
+#   output    必填。产物。
+#   pattern   必填。最多三行三列且各行等宽的字符网格；用引号保留空格，每个空格代表一个空槽。
+#   key       必填。把 pattern 中每个非空字符映射到物品或带引号的标签。
+#   keep      可选。保留原料中的工具而不消耗；与 damage 二选一。
+#   damage    可选。{item: 工具ID, amount: 每次扣除的耐久}，amount 默认 1；与 keep 二选一。
+#   id        可选。唯一配方 ID；省略时按工艺和产物自动生成（冲突时依次追加 _2、_3），显式重复会报错。
+# 写 keep 或 damage 时序列化器会换成 wtwfacore:tool_shaped；其他工艺不支持这两个键。
+# 值写法：物品写 mod:item；标签写 '#mod:tag'（整个值加引号）；带 NBT 写 'mod:item{...}' 或对象 {item: mod:item, nbt: '{...}', partial: true}（输入可写 partial: false 表示精确匹配，产物不要写 partial）；产物可用 '2x mod:item' 数量前缀。
+# 示例：
+# - output: 2x wtwfacore:copper_rod
+#   pattern: ['  s', ' ts', '  s']
 #   key:
-#     p: '#minecraft:planks'
-#     l: '#minecraft:logs'
+#     s: minecraft:copper_ingot
+#     t: embers:tinker_hammer
+#   keep: embers:tinker_hammer
+#   id: wtwfacore:crafting/shaped/copper_rod_example
 
 type: minecraft:shaped
 recipes:
@@ -833,3 +840,10 @@ recipes:
     b: minecraft:slime_block
     c: tconstruct:sky_slime
     d: tconstruct:ender_slime
+- output: embers:item_vacuum
+  pattern: ['a a', 'aba', ' c ']
+  key:
+    a: thermal:lead_ingot
+    b: minecraft:hopper
+    c: embers:item_pipe
+  id: wtwfacore:crafting/shaped/item_vacuum

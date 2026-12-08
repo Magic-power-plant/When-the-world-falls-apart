@@ -1,0 +1,17 @@
+{
+  "sodium.dynamiclights.options.blockentities": "方块实体动态光照",
+  "sodium.dynamiclights.options.blockentities.desc": "若启用，方块实体将具有动态光照。",
+  "sodium.dynamiclights.options.creeper": "苦力怕光照质量",
+  "sodium.dynamiclights.options.creeper.desc": "配置苦力怕光照的更新速率。",
+  "sodium.dynamiclights.options.entities": "实体动态光照",
+  "sodium.dynamiclights.options.entities.desc": "若启用，实体（如生物和掉落物）将具有动态光照。",
+  "sodium.dynamiclights.options.mode": "质量模式",
+  "sodium.dynamiclights.options.mode.desc": "配置动态光源的更新速率",
+  "sodium.dynamiclights.options.page": "动态光照",
+  "sodium.dynamiclights.options.self": "手持光照",
+  "sodium.dynamiclights.options.self.desc": "启用第一人称动态光照。如果你使用的着色器自带动态光照，建议禁用此项。",
+  "sodium.dynamiclights.options.tnt": "TNT光照质量",
+  "sodium.dynamiclights.options.tnt.desc": "配置TNT光照的更新速率。",
+  "sodium.dynamiclights.options.underwater": "水下时熄灭",
+  "sodium.dynamiclights.options.underwater.desc": "启用对水敏感的光源检查。这意味着某些物品在水下时不会发光。"
+}

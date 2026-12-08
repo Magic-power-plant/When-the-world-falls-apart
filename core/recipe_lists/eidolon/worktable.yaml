@@ -1,0 +1,41 @@
+# 工作台配方（eidolon:worktable）
+# 文件顶层键：
+#   type      必填。工艺 ID，本文件固定为 eidolon:worktable，它决定下文可用的条目键。
+#   variants  可选。字符串列表；每个值会把条目字符串中的 {variant} 替换后生成一组配方，id 中同样可用。
+#   recipes   必填。配方条目列表，每条以 “- ” 开头。
+# 条目键：
+#   pattern   必填。固定三行、每行三个字符的网格；字符在 key 中取原料，空格表示该槽位留空。
+#   reagents  必填。3x3 之外的四个原料槽位，固定四个字符，留空用空格补齐。
+#   key       必填。单字符到原料的映射，键必须是单个字符。
+#   output    必填。产物，可加数量前缀；编码时写入 result。
+#   id        可选。唯一配方 ID；省略时按工艺和产物自动生成（冲突时依次追加 _2、_3），显式重复会报错。
+# pattern 和 reagents 的尾随空格有意义，必须加引号（如 ' p '、'n d '），否则 YAML 会截掉空格。
+# 值写法：物品写 mod:item；标签写 '#mod:tag'（整个值加引号）；带 NBT 写 'mod:item{...}' 或对象 {item: mod:item, nbt: '{...}', partial: true}（输入可写 partial: false 表示精确匹配，产物不要写 partial）；产物可用 '2x mod:item' 数量前缀。
+# 示例：
+# - pattern: ['  p', ' s ', 'e  ']
+#   reagents: 'n d '
+#   key:
+#     p: '#forge:ingots/pewter'
+#     s: eidolon:pewter_inlay
+#     e: '#forge:ender_pearls'
+#     n: '#forge:nuggets/gold'
+#     d: '#forge:nuggets/silver'
+#   output: eidolon:athame
+#   id: wtwfacore:eidolon/worktable/athame_example
+
+type: eidolon:worktable
+recipes: 
+- pattern: ['aba', 'cdc', 'cfc']
+  reagents: 'hijk'
+  key:
+    a: wtwfacore:elemental_soil
+    b: twilightforest:uberous_soil
+    c: eidolon:pewter_inlay
+    d: wtwfacore:pewter_machine_frame
+    f: eidolon:arcane_gold_block
+    h: wtwfacore:caelic_soil
+    i: wtwfacore:terran_soil
+    j: wtwfacore:aqueous_soil
+    k: wtwfacore:magmatic_soil
+  output: eidolon:planter
+  id: wtwfacore:eidolon/worktable/planter

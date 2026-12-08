@@ -1,11 +1,16 @@
 # 流体魔源转换（starbunclemania:fluid_sourcelink）
-# 文件顶层的 type 选择工艺；每条配方写在 recipes 列表下，以 “- ” 开头。
-# fluid 写流体注册 ID，mbToSourceRatio 写该流体的 mB 到魔源的换算系数。
-# 可选 id 指定唯一的配方 ID，省略时自动生成。
-#
-# 条目示例（写在 recipes 下）
+# 文件顶层键：
+#   type             必填。工艺 ID，本文件固定为 starbunclemania:fluid_sourcelink，它决定下文可用的条目键。
+#   variants         可选。字符串列表；每个值会把条目字符串中的 {variant} 替换后生成一组配方，id 中同样可用。
+#   recipes          必填。配方条目列表，每条以 “- ” 开头。
+# 条目键：
+#   fluid            必填。流体注册 ID，直接写 mod:fluid，不加数量前缀。
+#   mbToSourceRatio  必填。该流体每 mB 转换出的魔源系数。
+#   id               可选。唯一配方 ID；省略时按工艺和产物自动生成（冲突时依次追加 _2、_3），显式重复会报错。
+# 示例：
 # - fluid: wtwfacore:compression_liquid_source
 #   mbToSourceRatio: 10
+#   id: wtwfacore:fluid_sourcelink/compression_liquid_source_example
 
 type: starbunclemania:fluid_sourcelink
 recipes:

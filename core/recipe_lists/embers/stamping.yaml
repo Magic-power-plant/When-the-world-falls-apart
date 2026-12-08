@@ -1,15 +1,24 @@
 # 余烬冲压（embers:stamping）
-# 文件顶层的 type 选择工艺；每条配方写在 recipes 列表下，以 “- ” 开头。
-# stamp 写冲模，output 写产物；按需用 input 指定物品原料、fluid 指定流体（如 '90x #forge:molten_steel'）。
-# 可选 requireTags 列出需非空的物品标签，标签名省略 #；在 input、fluid 或 output 中引用标签时保留 # 并给整串加引号。
-# 可选 id 指定唯一的配方 ID，省略时自动生成。
-#
-# 条目示例（写在 recipes 下）
-# - fluid: '90x #forge:molten/high_carbon_iron'
+# 文件顶层键：
+#   type         必填。工艺 ID，本文件固定为 embers:stamping，它决定下文可用的条目键。
+#   variants     可选。字符串列表；每个值会把条目字符串中的 {variant} 替换后生成一组配方，id 中同样可用。
+#   recipes      必填。配方条目列表，每条以 “- ” 开头。
+# 条目键：
+#   stamp        必填。冲模。
+#   output       必填。产物。
+#   input        可选。物品原料。
+#   fluid        可选。流体原料。
+#   requireTags  可选。需非空的物品标签列表，写 ID 时省略 #。
+#   id           可选。唯一配方 ID；省略时按工艺和产物自动生成（冲突时依次追加 _2、_3），显式重复会报错。
+# 值写法：物品写 mod:item；标签写 '#mod:tag'（整个值加引号）；带 NBT 写 'mod:item{...}' 或对象 {item: mod:item, nbt: '{...}', partial: true}（输入可写 partial: false 表示精确匹配，产物不要写 partial）；产物可用 '2x mod:item' 数量前缀。
+# 流体写法：'90x mod:fluid' 或 '90x #mod:tag'（数量单位 mB），也可写 {fluid: mod:fluid, amount: 90} 或 {tag: mod:tag, amount: 90}。
+# 示例：
+# - fluid: '90x #forge:molten_iron'
 #   output: '#forge:ingots/high_carbon_iron'
 #   stamp: embers:ingot_stamp
 #   requireTags:
 #     - forge:ingots/iron
+#   id: wtwfacore:stamping/high_carbon_iron_example
 
 type: embers:stamping
 recipes:

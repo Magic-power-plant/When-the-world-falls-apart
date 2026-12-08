@@ -5,11 +5,14 @@
 	group: "408E25382E8101E6"
 	id: "39A8EFB4C2E39667"
 	order_index: 0
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: ["7603CF0B7E7C1D64"]
 			id: "5174BBE55742E968"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "398D2F5D8023FA85"
 				item: "aether:sun_altar"
@@ -22,6 +25,7 @@
 		{
 			dependencies: ["7603CF0B7E7C1D64"]
 			id: "3A0CA38C24DF3C94"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7BF0C6C3AACA4FEF"
 				item: {
@@ -43,6 +47,7 @@
 				"5174BBE55742E968"
 			]
 			id: "2411FF8071232F1C"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "15809B8A851EC470"
 				item: "wtwfacore:root_wrapped_invar_ingot"
@@ -55,6 +60,7 @@
 		{
 			dependencies: ["2411FF8071232F1C"]
 			id: "6860C38ABBA65E67"
+			quest_enhance_disable_scroll_paging: false
 			subtitle: "6"
 			tasks: [{
 				id: "5C60EA82B3FFF5CA"
@@ -68,6 +74,7 @@
 		{
 			dependencies: ["6860C38ABBA65E67"]
 			id: "305F875F7FEF6940"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
 					id: "35D80C784F8B9A6C"
@@ -87,6 +94,7 @@
 		{
 			dependencies: ["305F875F7FEF6940"]
 			id: "729A048C09EFCC70"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "39A85DD3D7255C3D"
 				item: "rootsclassic:attuned_standing_stone"
@@ -98,6 +106,7 @@
 		{
 			dependencies: ["729A048C09EFCC70"]
 			id: "3CBB04167549B946"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "31C8002C5DAF3923"
 				item: "rootsclassic:crystal_staff"
@@ -109,6 +118,7 @@
 		{
 			dependencies: ["729A048C09EFCC70"]
 			id: "153371DCCE02D840"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
 					id: "724AF674CF94271E"
@@ -132,6 +142,7 @@
 		{
 			dependencies: ["729A048C09EFCC70"]
 			id: "09C8EEB0DEF8B4F2"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "074F437C61FA1E02"
 				item: "wtwfacore:spiritleaf"
@@ -147,6 +158,7 @@
 				"153371DCCE02D840"
 			]
 			id: "57012B33115F25E7"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6F98FB810BF101E3"
 				item: "wtwfacore:life_sustaining_metal"
@@ -158,6 +170,7 @@
 		{
 			dependencies: ["57012B33115F25E7"]
 			id: "3C0C7606E471A213"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "47078850FFB69E83"
 				item: "eidolon:pewter_ingot"
@@ -169,6 +182,7 @@
 		{
 			dependencies: ["57012B33115F25E7"]
 			id: "2FAF045659CA000C"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "292B29BA60C38D4F"
 				item: "wtwfacore:weighty_lead_ingot"
@@ -183,6 +197,7 @@
 				"2FAF045659CA000C"
 			]
 			id: "7F72584E0E5741CB"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6B9E7470A6C9267A"
 				item: "wtwfacore:pewter_machine_frame"
@@ -197,6 +212,7 @@
 				"2FAF045659CA000C"
 			]
 			id: "0CF5AAF109B4F327"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "69ACA1323E0ED376"
 				item: "wtwfacore:weighty_lead_machine_frame"
@@ -211,6 +227,7 @@
 				"7EC9CB298CC6BD97"
 			]
 			id: "745D1D16A93CA08E"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "39B7E835BB75C855"
 				item: "eidolon:crucible"
@@ -222,6 +239,7 @@
 		{
 			dependencies: ["0CF5AAF109B4F327"]
 			id: "259474B8CA2B84F2"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "061CB1456281E351"
 				item: "enchanted:witch_oven"
@@ -236,6 +254,7 @@
 				"7EC9CB298CC6BD97"
 			]
 			id: "065615941C5F5D00"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0ED86CBBBD16741B"
 				item: "enchanted:witch_cauldron"
@@ -247,6 +266,7 @@
 		{
 			dependencies: ["259474B8CA2B84F2"]
 			id: "7EC9CB298CC6BD97"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				count: 6L
 				id: "4A20934BAE912A93"
@@ -259,6 +279,7 @@
 		{
 			dependencies: ["729A048C09EFCC70"]
 			id: "5B8E3745CA4465EA"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
 					id: "7DCCF2D442BA6367"
@@ -280,6 +301,7 @@
 				"3CBB04167549B946"
 			]
 			id: "5AD2EA3919E55CE2"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6EC5B9503E203FA0"
 				item: "rootsclassic:spell_powder"
@@ -294,6 +316,7 @@
 				"745D1D16A93CA08E"
 			]
 			id: "2738E9D4B8243E55"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1FC0F1BDD03D7CB5"
 				item: "eidolon:worktable"
@@ -305,6 +328,7 @@
 		{
 			dependencies: ["065615941C5F5D00"]
 			id: "240350AE373D0768"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "67FD9CBE2B5A0CE0"
 				item: "enchanted:distillery"
@@ -314,8 +338,12 @@
 			y: -0.5d
 		}
 		{
-			dependencies: ["2738E9D4B8243E55"]
+			dependencies: [
+				"2738E9D4B8243E55"
+				"5C35AA1D70B201A4"
+			]
 			id: "15DF44B3776C48C8"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "54B76A5281CB934B"
 				item: "eidolon:planter"
@@ -331,6 +359,7 @@
 			]
 			description: ["在这里写下任务说明。"]
 			id: "7F947B961216BABD"
+			quest_enhance_disable_scroll_paging: false
 			shape: "circle"
 			tasks: [{
 				id: "7F947B961216BABE"
@@ -348,6 +377,7 @@
 			]
 			description: ["在这里写下任务说明。"]
 			id: "7F947B961216BABF"
+			quest_enhance_disable_scroll_paging: false
 			shape: "circle"
 			tasks: [{
 				id: "7F947B961216BAC0"
@@ -362,6 +392,7 @@
 			dependencies: ["7F947B961216BABF"]
 			description: ["在这里写下任务说明。"]
 			id: "7F947B961216BAC1"
+			quest_enhance_disable_scroll_paging: false
 			shape: "circle"
 			tasks: [{
 				id: "7F947B961216BAC3"
@@ -373,25 +404,9 @@
 			y: -2.0d
 		}
 		{
-			dependencies: [
-				"7F947B961216BABF"
-				"7F947B961216BABD"
-			]
-			description: ["在这里写下任务说明。"]
-			id: "7F947B961216BAC2"
-			shape: "circle"
-			tasks: [{
-				id: "7F947B961216BAC4"
-				item: "enchanted:witch_cauldron"
-				type: "item"
-			}]
-			title: "新任务"
-			x: 19.5d
-			y: -0.5d
-		}
-		{
 			description: ["在这里写下任务说明。"]
 			id: "7F947B961216BAC5"
+			quest_enhance_disable_scroll_paging: false
 			shape: "circle"
 			tasks: [{
 				count: 6L
@@ -400,12 +415,13 @@
 				type: "item"
 			}]
 			title: "新任务"
-			x: 11.5d
+			x: 10.0d
 			y: -3.5d
 		}
 		{
 			description: ["在这里写下任务说明。"]
 			id: "7F947B961216BAC6"
+			quest_enhance_disable_scroll_paging: false
 			shape: "circle"
 			tasks: [{
 				count: 6L
@@ -414,12 +430,13 @@
 				type: "item"
 			}]
 			title: "新任务"
-			x: 13.5d
+			x: 12.0d
 			y: -3.5d
 		}
 		{
 			description: ["在这里写下任务说明。"]
 			id: "7F947B961216BAC9"
+			quest_enhance_disable_scroll_paging: false
 			shape: "circle"
 			tasks: [{
 				id: "7F947B961216BACA"
@@ -433,6 +450,7 @@
 		{
 			description: ["在这里写下任务说明。"]
 			id: "7F947B961216BACB"
+			quest_enhance_disable_scroll_paging: false
 			shape: "circle"
 			title: "新任务"
 			x: 21.5d
@@ -441,6 +459,7 @@
 		{
 			description: ["在这里写下任务说明。"]
 			id: "7F947B961216BACC"
+			quest_enhance_disable_scroll_paging: false
 			shape: "circle"
 			tasks: [{
 				id: "7F947B961216BACD"
@@ -454,6 +473,7 @@
 		{
 			description: ["在这里写下任务说明。"]
 			id: "7F947B961216BACE"
+			quest_enhance_disable_scroll_paging: false
 			shape: "circle"
 			title: "新任务"
 			x: 25.5d
@@ -462,14 +482,17 @@
 		{
 			description: ["在这里写下任务说明。"]
 			id: "7F947B961216BACF"
+			quest_enhance_disable_scroll_paging: false
 			shape: "circle"
 			title: "新任务"
 			x: 27.5d
 			y: -0.5d
 		}
 		{
+			dependencies: ["6860C38ABBA65E67"]
 			description: ["在这里写下任务说明。"]
 			id: "7F947B961216BAD0"
+			quest_enhance_disable_scroll_paging: false
 			shape: "circle"
 			tasks: [{
 				id: "7F947B961216BAD1"
@@ -479,6 +502,18 @@
 			title: "新任务"
 			x: -4.0d
 			y: -2.0d
+		}
+		{
+			dependencies: ["745D1D16A93CA08E"]
+			id: "5C35AA1D70B201A4"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3EB25B6CF962C375"
+				item: "eidolon:arcane_gold_ingot"
+				type: "item"
+			}]
+			x: 13.5d
+			y: -3.0d
 		}
 	]
 	title: "蹂践刍荛"

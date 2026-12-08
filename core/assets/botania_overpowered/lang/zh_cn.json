@@ -1,0 +1,4 @@
+{
+  "bot_op.error.dandelifeon": "在 %s 处出错：%s",
+  "bot_op.mana.display": "魔力：%s/%s(%s)"
+}

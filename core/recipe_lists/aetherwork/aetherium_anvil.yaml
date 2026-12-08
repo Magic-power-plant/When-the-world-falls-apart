@@ -1,17 +1,31 @@
 # 以太砧锻造（aetherworks:aetherium_anvil）
-# 文件顶层的 type 选择工艺；每条配方写在 recipes 列表下，以 “- ” 开头。
-# input 写待锻造的物品，output 写产物。count 为产出数量，chance 为产出概率（0～1，默认 1）。
-# 可选锻造参数及默认值：difficulty 难度 5，emberPerHit 每击消耗余烬 90，numberOfHits 锤击次数 25，temperatureMin / temperatureMax 温度范围 2200～2500。
-# 可选 id 指定唯一的配方 ID，省略时自动生成。
-#
-# 条目示例（写在 recipes 下）
+# 文件顶层键：
+#   type            必填。工艺 ID，本文件固定为 aetherworks:aetherium_anvil，它决定下文可用的条目键。
+#   variants        可选。字符串列表；每个值会把条目字符串中的 {variant} 替换后生成一组配方，id 中同样可用。
+#   recipes         必填。配方条目列表，每条以 “- ” 开头。
+# 条目键：
+#   input           必填。待锻造的物品。
+#   output          必填。产物。
+#   count           可选。产物数量，默认取 output 的数量前缀，否则为 1。
+#   chance          可选。产物概率（0～1），默认 1。
+#   difficulty      可选。锻造难度，默认 5。
+#   emberPerHit     可选。每击消耗的余烬，默认 90。
+#   numberOfHits    可选。锤击次数，默认 25。
+#   temperatureMin  可选。最低温度，默认 2200。
+#   temperatureMax  可选。最高温度，默认 2500。
+#   id              可选。唯一配方 ID；省略时按工艺和产物自动生成（冲突时依次追加 _2、_3），显式重复会报错。
+# 值写法：物品写 mod:item；标签写 '#mod:tag'（整个值加引号）；带 NBT 写 'mod:item{...}' 或对象 {item: mod:item, nbt: '{...}', partial: true}（输入可写 partial: false 表示精确匹配，产物不要写 partial）；产物可用 '2x mod:item' 数量前缀。
+# 示例：
 # - input: wtwfacore:refine_inferno_bulb
 #   output: wtwfacore:aetherwork_inferno_bulb
+#   count: 1
+#   chance: 1.0
 #   difficulty: 3
 #   emberPerHit: 100
 #   numberOfHits: 5
-#   temperatureMax: 3000
 #   temperatureMin: 2000
+#   temperatureMax: 3000
+#   id: wtwfacore:aetherium_anvil/aetherwork_inferno_bulb_example
 
 type: aetherworks:aetherium_anvil
 recipes:

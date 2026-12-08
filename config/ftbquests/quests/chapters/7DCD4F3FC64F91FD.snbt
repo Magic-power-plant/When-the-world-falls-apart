@@ -6,6 +6,8 @@
 	icon: "embers:ember_crystal_cluster"
 	id: "7DCD4F3FC64F91FD"
 	order_index: 0
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
 	quests: [
 		{
@@ -18,6 +20,7 @@
 				"  你的直觉告诉你，如果要回到甚至超越曾经的的地位，那就做一个工作台"
 			]
 			id: "464E89E8C0679F9D"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "3B92D1936646EEFE"
@@ -48,6 +51,7 @@
 				"  你在周围游荡一会之后，遇到了当地的居民。他们告诉你，如果你挖一些矿物，他们就允许你借用他们的高炉去熔炼矿物"
 			]
 			id: "287F942983B75137"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "3A4009C789E47AAA"
@@ -60,26 +64,89 @@
 					type: "item"
 				}
 				{
-					id: "5F60FF15D55A7D8D"
+					id: "7DDDD0C5CCB1151C"
 					item: {
 						Count: 1
-						id: "iceandfire:copper_pickaxe"
+						id: "tconstruct:pickaxe"
 						tag: {
 							Damage: 0
-							Enchantments: [
+							tic_broken: 0b
+							tic_materials: [
+								"tconstruct:copper"
+								"tconstruct:wood"
+								"tconstruct:string"
+							]
+							tic_modifiers: [
 								{
-									id: "minecraft:unbreaking"
-									lvl: 5s
+									level: 5
+									name: "tconstruct:haste"
 								}
 								{
-									id: "minecraft:fortune"
-									lvl: 3s
+									level: 1
+									name: "tconstruct:creative_slot"
 								}
 								{
-									id: "minecraft:efficiency"
-									lvl: 5s
+									level: 3
+									name: "tconstruct:luck"
+								}
+								{
+									level: 5
+									name: "tconstruct:reinforced"
+								}
+								{
+									level: 1
+									name: "tconstruct:cultivated"
+								}
+								{
+									level: 1
+									name: "tconstruct:stringy"
+								}
+								{
+									level: 1
+									name: "tconstruct:pierce"
+								}
+								{
+									level: 1
+									name: "tconstruct:dwarven"
 								}
 							]
+							tic_persistent: {
+								abilities: -1
+								"tconstruct:creative": {
+									abilities: 2
+									upgrades: 10
+								}
+								upgrades: -10
+							}
+							tic_stats: {
+								"tconstruct:attack_damage": 1.5f
+								"tconstruct:attack_speed": 1.2f
+								"tconstruct:durability": 210.0f
+								"tconstruct:harvest_tier": "minecraft:iron"
+								"tconstruct:mining_speed": 25.0f
+							}
+							tic_upgrades: [
+								{
+									level: 5
+									name: "tconstruct:haste"
+								}
+								{
+									level: 1
+									name: "tconstruct:creative_slot"
+								}
+								{
+									level: 3
+									name: "tconstruct:luck"
+								}
+								{
+									level: 5
+									name: "tconstruct:reinforced"
+								}
+							]
+							tic_volatile_data: {
+								abilities: 3
+								upgrades: 13
+							}
 						}
 					}
 					type: "item"
@@ -114,6 +181,7 @@
 			dependencies: ["287F942983B75137"]
 			description: ["更多的矿物，但仅仅是冰山一角"]
 			id: "4388C7A48EF6A00C"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "5FB03E2377C1DBBF"
@@ -168,6 +236,7 @@
 			]
 			description: ["在本整合包中每个主线模组都会至少有一个对应的机器框架。"]
 			id: "6A9E76BBFBFF08E6"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 2
 				id: "5BF1791EE6739D72"
@@ -191,6 +260,7 @@
 				"  你敏锐的发现，在这个混乱的世界里，这似乎是一种通向科学殿堂的捷径"
 			]
 			id: "70C7AC238F562D72"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "6BB2CB24469D232A"
@@ -254,7 +324,9 @@
 		}
 		{
 			dependencies: ["70C7AC238F562D72"]
+			description: ["方镁矾在烧结后，具有远超一般陶器的性能。并且似乎非常适合与铁制部件共同构成一个机器系统"]
 			id: "1F75FE75A06C1D8A"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					count: 4
@@ -314,8 +386,19 @@
 			description: [
 				"使用例"
 				"{image:ftb:textures/quests/ch1/001.png width:175 height:100 align:center}"
+				"矮人的知识告诉我，余烬能量是一种弥散在空气中难以被利用的物质。"
+				"更多的资料遗失了。"
+				""
+				"研究中断了？"
+				"但经过我的野外考察，矮人的聚居遗迹常常分布在远远深于其他种族的位置。"
+				"我觉得深入地下是必要的。"
+				""
+				"真相似乎在我眼前浮现了，余烬能量在基岩处富集，甚至凝成结晶。"
+				"如此以来我可以开采利用它，驱动那些空有图纸却无法工作的机器（当然，这仅仅是我的推测）"
+				"那么开干吧"
 			]
 			id: "7B72BB04D9593103"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 10
 				id: "041E30BE23D92295"
@@ -335,6 +418,7 @@
 		{
 			dependencies: ["7B72BB04D9593103"]
 			id: "26D635973C22D985"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 10
 				id: "29E7F762A8CC00E2"
@@ -360,6 +444,7 @@
 		{
 			dependencies: ["26D635973C22D985"]
 			id: "45DBFBC9902D70CA"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "2EB0DAAC59E54019"
 				item: {
@@ -403,6 +488,7 @@
 		{
 			dependencies: ["45DBFBC9902D70CA"]
 			id: "4F74A6DD26FAD2D3"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7B9B43F24FDA2A9D"
 				item: "wtwfacore:caminite_machine_frame"
@@ -413,7 +499,7 @@
 				item: "embers:melter"
 				type: "item"
 			}]
-			title: "机器框架^2"
+			title: "非常好的增产"
 			x: 13.5d
 			y: 4.5d
 		}
@@ -421,6 +507,7 @@
 			dependencies: ["4F74A6DD26FAD2D3"]
 			dependency_requirement: "one_completed"
 			id: "36AC29763EB20D80"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "1761E14976FAD6E5"
 				item: "wtwfacore:caminite_machine_frame"
@@ -432,13 +519,14 @@
 				item: "embers:geologic_separator"
 				type: "item"
 			}]
-			title: "增产！！"
+			title: "副产！！"
 			x: 15.0d
 			y: 4.5d
 		}
 		{
 			dependencies: ["6A9E76BBFBFF08E6"]
 			id: "395C25F2870656A5"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "66E4FA5F59676F14"
 				item: "embers:flat_stamp"
@@ -466,6 +554,7 @@
 				"4F74A6DD26FAD2D3"
 			]
 			id: "78461DDBED364D01"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 5
 				id: "60424B6E57D2AFE7"
@@ -485,6 +574,7 @@
 		{
 			dependencies: ["78461DDBED364D01"]
 			id: "4C285812AF667693"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "523A7909F929F9AC"
 				item: "minecraft:furnace"
@@ -502,6 +592,7 @@
 		{
 			dependencies: ["6A9E76BBFBFF08E6"]
 			id: "0FBAFF89847FF381"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "64D46DA4197B38DD"
 				item: "minecraft:chest"
@@ -513,13 +604,14 @@
 				item: "minecraft:chest"
 				type: "item"
 			}]
-			title: "屎？！"
+			title: "好昂贵"
 			x: 3.0d
 			y: -1.0d
 		}
 		{
 			dependencies: ["0FBAFF89847FF381"]
 			id: "27D99AD036A92839"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "38C5D8730B16BA43"
 				item: {
@@ -543,6 +635,7 @@
 			dependencies: ["0FBAFF89847FF381"]
 			icon: "functionalstorage:oak_1"
 			id: "192EB2D6713CE7A1"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "4543E28B38DF4D95"
 				item: "functionalstorage:oak_1"
@@ -566,6 +659,7 @@
 		{
 			dependencies: ["6A9E76BBFBFF08E6"]
 			id: "6FEE5F4C205643E8"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 2
 				id: "04CC595DA0448F91"
@@ -583,6 +677,7 @@
 		{
 			dependencies: ["0FBAFF89847FF381"]
 			id: "028DAE83BD7C8C9D"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 2
 				id: "1CF2EE63A16D7AB8"
@@ -600,6 +695,7 @@
 		{
 			dependencies: ["0FBAFF89847FF381"]
 			id: "11B8E65B0A151B39"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 2
 				id: "7EE2DB7E15BDDEDD"
@@ -617,6 +713,7 @@
 		{
 			dependencies: ["0FBAFF89847FF381"]
 			id: "2AA5D6ADEAEDF3D7"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 2
 				id: "679D398DB14541DD"
@@ -634,6 +731,7 @@
 		{
 			dependencies: ["2AA5D6ADEAEDF3D7"]
 			id: "0FF98783F1A657D0"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 2
 				id: "22B3B21739257A62"
@@ -651,6 +749,7 @@
 		{
 			dependencies: ["0FF98783F1A657D0"]
 			id: "591C5ED79007D498"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 2
 				id: "60A85A93872039F2"
@@ -668,6 +767,7 @@
 		{
 			dependencies: ["591C5ED79007D498"]
 			id: "4144B175561D4032"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 2
 				id: "4B4C1DE9C1F5DFCD"
@@ -685,6 +785,7 @@
 		{
 			dependencies: ["192EB2D6713CE7A1"]
 			id: "5AEF6CDD514BAAB4"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 2
 				id: "6F255EF13805AA75"
@@ -702,6 +803,7 @@
 		{
 			dependencies: ["192EB2D6713CE7A1"]
 			id: "75D02245B0E529F0"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 2
 				id: "1A62812DE4575048"
@@ -719,6 +821,7 @@
 		{
 			dependencies: ["192EB2D6713CE7A1"]
 			id: "08D4FB0C536780D7"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 2
 				id: "60EFFF62E64B41A4"
@@ -736,6 +839,7 @@
 		{
 			dependencies: ["192EB2D6713CE7A1"]
 			id: "482B6679647E3CBF"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 2
 				id: "2479DA2C13BDB0C1"
@@ -753,6 +857,7 @@
 		{
 			dependencies: ["6A9E76BBFBFF08E6"]
 			id: "6851DB18E9990C1E"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 4
 				id: "1B2F58A64DE1BB38"
@@ -773,6 +878,7 @@
 				"6851DB18E9990C1E"
 			]
 			id: "038E42D71EEB080C"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "309D08FB05F9DFE0"
 				item: {
@@ -800,6 +906,7 @@
 		{
 			dependencies: ["1F75FE75A06C1D8A"]
 			id: "6EAB9B112028E1E0"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 6
 				id: "63A52358437677E3"
@@ -826,6 +933,7 @@
 		{
 			dependencies: ["1F75FE75A06C1D8A"]
 			id: "4323EC7748FD83B3"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 6
 				id: "422A687AA6CBFECF"
@@ -855,6 +963,7 @@
 				"4C285812AF667693"
 			]
 			id: "0EED39BB024DB4E6"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "2A12BE51FF50B01E"
 				item: "wtwfacore:caminite_machine_frame"
@@ -875,6 +984,7 @@
 				"4F74A6DD26FAD2D3"
 			]
 			id: "42DBC94DCDDF3C0E"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7F947B961216BABC"
 				item: "embers:fluid_vessel"
@@ -892,6 +1002,7 @@
 		{
 			dependencies: ["395C25F2870656A5"]
 			id: "4DF1E1B931FC7917"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "12C2DAD9424F7CBA"
 				item: "tconstruct:ingot_cast"
@@ -909,6 +1020,7 @@
 		{
 			dependencies: ["395C25F2870656A5"]
 			id: "52864485663965A3"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "62070D3876BFA07E"
 				item: "tconstruct:nugget_cast"
@@ -926,6 +1038,7 @@
 		{
 			dependencies: ["395C25F2870656A5"]
 			id: "5065EA267D9EB55C"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "019F7709550C4C29"
 				item: "tconstruct:plate_cast"
@@ -943,6 +1056,7 @@
 		{
 			dependencies: ["395C25F2870656A5"]
 			id: "0063D282EE88DE36"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "2ABC2BD7860C1C31"
 				item: "tconstruct:gear_cast"
@@ -963,6 +1077,7 @@
 				"3347F465C9F758CB"
 			]
 			id: "4259A59592911371"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 5
 				id: "54EB33AD54DBA990"
@@ -975,7 +1090,7 @@
 				item: { Count: 10, id: "embers:dawnstone_ingot" }
 				type: "item"
 			}]
-			title: "已经听到外面的鸟叫声了"
+			title: "你肯定之前已经见过了"
 			x: 11.0d
 			y: 8.0d
 		}
@@ -986,6 +1101,7 @@
 			]
 			icon: "wtwfacore:amber_fragment"
 			id: "3347F465C9F758CB"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "43A039953338F5E6"
 				item: {
@@ -1019,6 +1135,7 @@
 		{
 			dependencies: ["4259A59592911371"]
 			id: "73E89678058A0B31"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 2
 				id: "41C68E391E5AD17B"
@@ -1030,13 +1147,14 @@
 				item: "wtwfacore:dawnstone_machine_frame"
 				type: "item"
 			}]
-			title: "第三次了"
+			title: "机器框架^2"
 			x: 7.0d
 			y: 8.0d
 		}
 		{
 			dependencies: ["73E89678058A0B31"]
 			id: "5EB44A94B9C40E42"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
 					count: 4L
@@ -1062,6 +1180,7 @@
 		{
 			dependencies: ["4F74A6DD26FAD2D3"]
 			id: "7CFB6ABCAA23FCFC"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 5
 				id: "4C5AAAC158DC03D8"
@@ -1080,6 +1199,7 @@
 		{
 			dependencies: ["7CFB6ABCAA23FCFC"]
 			id: "59C8FC2430F8F774"
+			quest_enhance_disable_scroll_paging: false
 			subtitle: "冲刺，冲刺"
 			tasks: [{
 				id: "720A3CCA2693614F"
@@ -1097,6 +1217,7 @@
 				"476C2B3EDE0A32F1"
 			]
 			id: "019C8E2926BBDD2E"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "5EDFA86E584C572A"
 				item: "wtwfacore:spirit_silver_ingot"
@@ -1117,6 +1238,7 @@
 				"6B5BD8C1647B9EE6"
 			]
 			id: "02E48346A6DA587D"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "6048BD9C47D9E62E"
 				item: "embers_extended:liquid_ember_bucket"
@@ -1134,6 +1256,7 @@
 		{
 			dependencies: ["5EB44A94B9C40E42"]
 			id: "3775B13B82079B6E"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "655E3F357AFB625B"
 				item: "wtwfacore:super_ember_fuel"
@@ -1151,6 +1274,7 @@
 		{
 			dependencies: ["5EB44A94B9C40E42"]
 			id: "6B5BD8C1647B9EE6"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "789C5203988BA467"
 				item: "embers:wildfire_core"
@@ -1171,6 +1295,7 @@
 				"476C2B3EDE0A32F1"
 			]
 			id: "60ECDE3D8E5D8DA3"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "57EC81CB011F8E58"
 				item: "wtwfacore:ember_dawnstone_component"
@@ -1187,6 +1312,7 @@
 		{
 			dependencies: ["4F74A6DD26FAD2D3"]
 			id: "75C3193AFAA76552"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "53345A747B7E66DC"
 				item: "embers:molten_iron_bucket"
@@ -1205,6 +1331,7 @@
 			dependencies: ["75C3193AFAA76552"]
 			hide_dependent_lines: true
 			id: "476C2B3EDE0A32F1"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 2
 				id: "5B75695334970EA9"
@@ -1226,6 +1353,7 @@
 				"02E48346A6DA587D"
 			]
 			id: "5A3766144EE0857F"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 5
 				id: "047E5C55A8AF4D14"
@@ -1244,6 +1372,7 @@
 		{
 			dependencies: ["60ECDE3D8E5D8DA3"]
 			id: "10C78D5F2DDFF027"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "446F52DCF48D7654"
 				item: "minecraft:lava_bucket"
@@ -1260,6 +1389,7 @@
 		{
 			dependencies: ["1F75FE75A06C1D8A"]
 			id: "10CCB967ED7CED87"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7167B7C45DA9E78E"
 				item: "minecraft:compass"
@@ -1281,6 +1411,7 @@
 		}
 		{
 			id: "079C90AFEFEA591D"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					count: 5
@@ -1373,6 +1504,7 @@
 		{
 			dependencies: ["1F75FE75A06C1D8A"]
 			id: "1F8CFD8AAE342A9F"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 5
 				id: "47F6D4BE1E3DC1A9"
@@ -1403,6 +1535,7 @@
 		{
 			dependencies: ["45DBFBC9902D70CA"]
 			id: "695108C035545686"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "78158E11E5741B75"
 				item: {
@@ -1447,6 +1580,7 @@
 		{
 			dependencies: ["60ECDE3D8E5D8DA3"]
 			id: "25AF5F9A02F1BC38"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 10
 				id: "2E8820B3C182BE97"
@@ -1465,6 +1599,7 @@
 		{
 			dependencies: ["60ECDE3D8E5D8DA3"]
 			id: "31442BF71A0F1228"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 10
 				id: "0EC7760E01B25355"
@@ -1486,6 +1621,7 @@
 				"25AF5F9A02F1BC38"
 			]
 			id: "64A5CA17F4CA71AD"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					count: 10
@@ -1517,6 +1653,7 @@
 		}
 		{
 			id: "6D325CB1F544D017"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					count: 10
@@ -1552,6 +1689,7 @@
 			dependencies: ["64A5CA17F4CA71AD"]
 			dependency_requirement: "one_completed"
 			id: "1E6BC82DFA335ACD"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					count: 5
@@ -1577,6 +1715,7 @@
 		{
 			dependencies: ["1E6BC82DFA335ACD"]
 			id: "433010125AFAC261"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 5
 				id: "7B021AF68867E799"
@@ -1594,6 +1733,7 @@
 		{
 			dependencies: ["1E6BC82DFA335ACD"]
 			id: "349AAB38BCC376A5"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					count: 5
@@ -1622,6 +1762,7 @@
 				"349AAB38BCC376A5"
 			]
 			id: "07F1A04190F80C8B"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 5
 				id: "05D8365C846E010E"
@@ -1640,6 +1781,7 @@
 			dependencies: ["07F1A04190F80C8B"]
 			dependency_requirement: "one_completed"
 			id: "6706997AC6FF016D"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7A63C7DA6FB379E9"
 				item: "wtwfacore:source_gem_steel_ingot"
@@ -1651,6 +1793,7 @@
 		{
 			dependencies: ["6706997AC6FF016D"]
 			id: "07CF5C97DE499C0F"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "512FC47C047169F7"
 				item: "wtwfacore:source_gem_steel_machine_frame"
@@ -1663,6 +1806,7 @@
 		{
 			dependencies: ["6EAB9B112028E1E0"]
 			id: "296496DEC3C0BCC8"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 6
 				id: "53B9753FBFF69430"
@@ -1682,6 +1826,7 @@
 		{
 			dependencies: ["296496DEC3C0BCC8"]
 			id: "1D7EB3CA25423269"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 6
 				id: "7D4B7393C7D550D5"
@@ -1708,6 +1853,7 @@
 		{
 			dependencies: ["4323EC7748FD83B3"]
 			id: "5E2897450DD13A29"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 6
 				id: "19D03BDE0892F01A"
@@ -1727,6 +1873,7 @@
 		{
 			dependencies: ["4323EC7748FD83B3"]
 			id: "32A09ABF4FAE4AB1"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 6
 				id: "0C5C88F5680F6619"
@@ -1746,6 +1893,7 @@
 		{
 			dependencies: ["32A09ABF4FAE4AB1"]
 			id: "3127464837F90CA7"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 6
 				id: "7C6B8EFA3B7D9CED"
@@ -1772,6 +1920,7 @@
 		{
 			dependencies: ["73E89678058A0B31"]
 			id: "024543F269C2B996"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 5
 				id: "413732413A7FEE61"
@@ -1790,6 +1939,7 @@
 		{
 			dependencies: ["1E6BC82DFA335ACD"]
 			id: "48984B90CBC51885"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 5
 				id: "37F39D049925537B"
@@ -1820,6 +1970,7 @@
 		{
 			dependencies: ["3775B13B82079B6E"]
 			id: "55F05AD1F14C79EA"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "744096ABAC34A002"
 				item: "apotheosis:hellshelf"
@@ -1831,6 +1982,7 @@
 		{
 			dependencies: ["3775B13B82079B6E"]
 			id: "4C9DBEFF42B01A7C"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7E4F08EE91187A91"
 				item: "apotheosis:seashelf"
@@ -1842,6 +1994,7 @@
 		{
 			dependencies: ["3775B13B82079B6E"]
 			id: "7F031436E4D267F3"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0EF86101E24F340A"
 				item: "apotheosis:dormant_deepshelf"
@@ -1857,6 +2010,7 @@
 				"4C9DBEFF42B01A7C"
 			]
 			id: "5EF6E797335BF7B3"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "13878C0A9029FC15"
 				item: "minecraft:enchanting_table"
@@ -1871,6 +2025,7 @@
 				"2002E326F29B2700"
 			]
 			id: "26AEEA494AFDD879"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "416DFFFBE80B8B92"
 				item: "tconstruct:blazing_blood_bucket"
@@ -1887,6 +2042,7 @@
 		{
 			dependencies: ["6851DB18E9990C1E"]
 			id: "30C32C4A69B3E2DF"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "61EE78BD94AEAE71"
 				item: "mob_grinding_utils:tank"
@@ -1903,6 +2059,7 @@
 		{
 			dependencies: ["30C32C4A69B3E2DF"]
 			id: "473CDF146DB55B33"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 2
 				id: "2C375E66091665F2"
@@ -1928,6 +2085,7 @@
 		{
 			dependencies: ["473CDF146DB55B33"]
 			id: "616205041FB19531"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "64DED51B26B56E20"
 				item: {
@@ -1952,6 +2110,7 @@
 		{
 			dependencies: ["616205041FB19531"]
 			id: "435D013E02B535EB"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "5D031D94316EE00D"
 				item: {
@@ -1972,6 +2131,7 @@
 		{
 			dependencies: ["435D013E02B535EB"]
 			id: "360418D0BB1E43E9"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "5408480D2C7A2B82"
 				item: {
@@ -1995,6 +2155,7 @@
 				"15F2658D1D3ACDF6"
 			]
 			id: "0C11A5E072B3E4BB"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "3E1D7D915A6E9806"
@@ -2018,6 +2179,7 @@
 		{
 			dependencies: ["0C11A5E072B3E4BB"]
 			id: "0BCDD85C853926A4"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
 					id: "0CEA986F07FAE4AE"
@@ -2057,6 +2219,7 @@
 		{
 			dependencies: ["07CF5C97DE499C0F"]
 			id: "15F2658D1D3ACDF6"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "3CA1E6CF02F6E826"
 				item: "ars_nouveau:arcane_pedestal"
@@ -2071,6 +2234,7 @@
 				"0BCDD85C853926A4"
 			]
 			id: "6207483F1F05090B"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
 					id: "1D056D9D6E17E1D9"
@@ -2095,6 +2259,7 @@
 		{
 			dependencies: ["07CF5C97DE499C0F"]
 			id: "093ED98ADB0D239C"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1E271F1E309B9D6D"
 				item: "ars_nouveau:agronomic_sourcelink"
@@ -2106,6 +2271,7 @@
 		{
 			dependencies: ["07CF5C97DE499C0F"]
 			id: "64912F2091605FEF"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6CB42626F48F83D6"
 				item: "ars_nouveau:volcanic_sourcelink"
@@ -2117,6 +2283,7 @@
 		{
 			dependencies: ["07CF5C97DE499C0F"]
 			id: "2273DDFCB7BA5851"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "513B299AE7938259"
 				item: "ars_nouveau:alchemical_sourcelink"
@@ -2128,6 +2295,7 @@
 		{
 			dependencies: ["07CF5C97DE499C0F"]
 			id: "15875CFB587C39F1"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7135448D1E4AE81A"
 				item: "ars_nouveau:vitalic_sourcelink"
@@ -2139,6 +2307,7 @@
 		{
 			dependencies: ["07CF5C97DE499C0F"]
 			id: "57211ADC6F816C2E"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "19A117370606C5DE"
 				item: "ars_nouveau:mycelial_sourcelink"
@@ -2150,6 +2319,7 @@
 		{
 			dependencies: ["07CF5C97DE499C0F"]
 			id: "5F3FCF94B381B41D"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "2397BC6B50BDB6C6"
 				item: "starbunclemania:fluid_sourcelink"
@@ -2161,6 +2331,7 @@
 		{
 			dependencies: ["6207483F1F05090B"]
 			id: "4AF8A28460F4B544"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
 					id: "2A32CAC20623DC29"
@@ -2200,6 +2371,7 @@
 		{
 			dependencies: ["6207483F1F05090B"]
 			id: "1486737A92C3BE97"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "5CF5D1993BC3DE6F"
 				item: "ars_nouveau:basic_spell_turret"
@@ -2211,6 +2383,7 @@
 		{
 			dependencies: ["6207483F1F05090B"]
 			id: "2805FFCA43F5F505"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "73D4A6A65C419CC8"
 				item: "minecraft:netherite_ingot"
@@ -2222,6 +2395,7 @@
 		{
 			dependencies: ["2805FFCA43F5F505"]
 			id: "76AA8CFCB1D86010"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "08409F39C92C834E"
 				item: "wtwfacore:source_netherite_component"
@@ -2233,6 +2407,7 @@
 		{
 			dependencies: ["4AF8A28460F4B544"]
 			id: "0CB8F3827D0E75E9"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "18D14183600378F8"
 				item: "aetherworks:aether_shard"
@@ -2244,6 +2419,7 @@
 		{
 			dependencies: ["4AF8A28460F4B544"]
 			id: "2248D414A625B526"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0AB4871EEFB22460"
 				item: "wtwfacore:aetherworks_machine_frame"
@@ -2259,6 +2435,7 @@
 				"2248D414A625B526"
 			]
 			id: "0C705346953C3C54"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
 					id: "00EEC320D0B03A2D"
@@ -2285,6 +2462,7 @@
 				"1A0F29628A941424"
 			]
 			id: "727383B76CD6449C"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
 					id: "2C82B17CBAF531D8"
@@ -2306,6 +2484,7 @@
 				"2248D414A625B526"
 			]
 			id: "0E7B871D8D046F3E"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
 					id: "58F646C807F8A638"
@@ -2329,6 +2508,7 @@
 		{
 			dependencies: ["727383B76CD6449C"]
 			id: "486C13A07B14E377"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
 					id: "5EFD4025CDC35ABC"
@@ -2359,6 +2539,7 @@
 				"　　——盖哈尔德·舒勒姆"
 			]
 			id: "7603CF0B7E7C1D64"
+			quest_enhance_disable_scroll_paging: false
 			subtitle: "极难任务，现在要证明你有资格进入第二章"
 			tasks: [{
 				id: "53DAE30D41E432A3"
@@ -2372,6 +2553,7 @@
 		{
 			dependencies: ["76AA8CFCB1D86010"]
 			id: "1A0F29628A941424"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7159D5C203314374"
 				item: "aetherworks:heat_dial"
@@ -2383,6 +2565,7 @@
 		{
 			dependencies: ["6207483F1F05090B"]
 			id: "5C33321BCE55366A"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
 					id: "2F5AB81FCB2FF10E"
@@ -2416,6 +2599,7 @@
 		{
 			dependencies: ["5C33321BCE55366A"]
 			id: "31EDB4012351C4D6"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
 					id: "59AAA362E4B78BDB"
@@ -2447,6 +2631,7 @@
 		{
 			dependencies: ["5C33321BCE55366A"]
 			id: "4F63EA67FB3DDDDF"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
 					id: "5E008C122E7CF769"
@@ -2471,6 +2656,7 @@
 		{
 			dependencies: ["5C33321BCE55366A"]
 			id: "24C9437E3EC1140B"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
 					id: "75E0F3A7AE5BE2BA"
@@ -2503,6 +2689,7 @@
 				"24C9437E3EC1140B"
 			]
 			id: "45680CA48E3DDD4E"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "3F7CBCFC63E098D6"
 				item: "ae2:pattern_provider"
@@ -2514,6 +2701,7 @@
 		{
 			dependencies: ["4F63EA67FB3DDDDF"]
 			id: "597D9F4F36AD93AB"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
 					id: "7A2EDD79BD5A0AB4"
@@ -2532,6 +2720,7 @@
 		{
 			dependencies: ["45680CA48E3DDD4E"]
 			id: "4346A52055B2BDD7"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "2F5DF33125097E43"
 				item: "mae2:pattern_p2p_tunnel"
@@ -2543,6 +2732,7 @@
 		{
 			dependencies: ["5A3766144EE0857F"]
 			id: "2002E326F29B2700"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 5
 				id: "6C999ED52ED46C10"

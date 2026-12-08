@@ -5,10 +5,13 @@
 	group: ""
 	id: "75031178FCE77A93"
 	order_index: 0
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
 	quests: [
 		{
 			id: "4E0A277D13CCAF1F"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1F080F0E116918F1"
 				type: "checkmark"
@@ -20,6 +23,7 @@
 		{
 			dependencies: ["4E0A277D13CCAF1F"]
 			id: "7B9913B9FB4BA1DE"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				command: "/gamerule keepInventory true"
 				id: "7878878CE288E7F5"
@@ -37,6 +41,7 @@
 			can_repeat: true
 			dependencies: ["4E0A277D13CCAF1F"]
 			id: "539297FEBF5C6ACF"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				command: "/ae2 channelmode infinite"
 				id: "5E06257175A18CBA"
@@ -54,6 +59,7 @@
 			can_repeat: true
 			dependencies: ["4E0A277D13CCAF1F"]
 			id: "43C734D9747C26A9"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				command: "/effect give @s minecraft:night_vision infinite 100"
 				id: "2D65179A1E46F68D"
@@ -71,6 +77,7 @@
 			can_repeat: true
 			dependencies: ["4E0A277D13CCAF1F"]
 			id: "652D8403459BBE48"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				command: "/effect give @s minecraft:saturation infinite 100"
 				id: "3390F9437772D38F"
@@ -93,6 +100,7 @@
 				"只要你想"
 			]
 			id: "690C1B29594B7D7E"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "2ADFDEDD30EB9BFD"
 				title: "JEI作弊模式"
@@ -109,6 +117,7 @@
 				"也可以直接完成你不想完成的任务"
 			]
 			id: "00A9326861D4A65E"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "18E54299EB1ADAC1"
 				title: "任务编辑模式"
@@ -119,6 +128,7 @@
 		}
 		{
 			id: "76E8EF344AC3684D"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1D08DB7B152D70DE"
 				title: "注意事项"
@@ -130,6 +140,7 @@
 		{
 			dependencies: ["76E8EF344AC3684D"]
 			id: "3355E1A2FC16B391"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "4BBBCE9E0E2B87DB"
 				title: "有部分物品被禁用了"
@@ -147,6 +158,7 @@
 				"&4&l但是因此出现的bug需要你自己解决&r&r"
 			]
 			id: "57B8878CD2889A94"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "28310869D929AA21"
 				title: "私货"
@@ -158,6 +170,7 @@
 		{
 			dependencies: ["76E8EF344AC3684D"]
 			id: "458A6C2CDE215AF6"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "3486EA23CDA76FC5"
 				title: "记得领取任务奖励，不然可能会卡进度"
@@ -171,6 +184,7 @@
 			can_repeat: true
 			dependencies: ["4E0A277D13CCAF1F"]
 			id: "2E8D69BE2F2CDAE8"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				command: "/fly"
 				id: "0E5DBF65C792CB6A"
@@ -187,6 +201,7 @@
 		{
 			dependencies: ["4E0A277D13CCAF1F"]
 			id: "08CE5B676C69D452"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "7A3F1A6481A6178D"

@@ -1,10 +1,15 @@
 # 扩展工作台有序合成（extendedcrafting:shaped_table）
-# 文件顶层的 type 选择工艺；每条配方写在 recipes 列表下，以 “- ” 开头。
-# pattern 每行对应工作台的一行，各行等宽，尺寸须适合目标工作台。用引号保留空格（空槽）。
-# key 为每个非空字符指定物品 ID 或标签，例如 '#forge:ingots/iron'。output 写产物。
-# 可选 id 指定唯一的配方 ID，省略时自动生成。
-#
-# 条目示例（写在 recipes 下）
+# 文件顶层键：
+#   type      必填。工艺 ID，本文件固定为 extendedcrafting:shaped_table，它决定下文可用的条目键。
+#   variants  可选。字符串列表；每个值会把条目字符串中的 {variant} 替换后生成一组配方，id 中同样可用。
+#   recipes   必填。配方条目列表，每条以 “- ” 开头。
+# 条目键：
+#   output    必填。产物。
+#   pattern   必填。字符网格，行数与宽度由目标工作台决定，各行等宽；用引号保留空格，每个空格代表一个空槽。
+#   key       必填。把 pattern 中每个非空字符映射到物品或带引号的标签。
+#   id        可选。唯一配方 ID；省略时按工艺和产物自动生成（冲突时依次追加 _2、_3），显式重复会报错。
+# 值写法：物品写 mod:item；标签写 '#mod:tag'（整个值加引号）；带 NBT 写 'mod:item{...}' 或对象 {item: mod:item, nbt: '{...}', partial: true}（输入可写 partial: false 表示精确匹配，产物不要写 partial）；产物可用 '2x mod:item' 数量前缀。
+# 示例：
 # - pattern:
 #     - aaaaa
 #     - a   a
@@ -14,6 +19,7 @@
 #   key:
 #     a: eidolon:pewter_ingot
 #   output: wtwfacore:pewter_machine_frame
+#   id: wtwfacore:shaped_table/pewter_machine_frame_example
 
 type: extendedcrafting:shaped_table
 recipes:

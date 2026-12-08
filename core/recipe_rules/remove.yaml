@@ -387,6 +387,7 @@ ids:
 - eidolon:arcane_gold_ingot_alchemy
 - eidolon:planter
 - eidolon:death_essence
+- embers:item_vacuum
 outputs:
 - twilightforest:uncrafting_table
 - '#goety:chests'

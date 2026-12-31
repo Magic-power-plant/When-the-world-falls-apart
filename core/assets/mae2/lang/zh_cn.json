@@ -1,8 +1,8 @@
 {
-  "block.mae2.4x_crafting_accelerator": "4x并行处理单元",
-  "block.mae2.16x_crafting_accelerator": "16x并行处理单元",
-  "block.mae2.64x_crafting_accelerator": "64x并行处理单元",
-  "block.mae2.256x_crafting_accelerator": "256x并行处理单元",
+  "block.mae2.4x_crafting_accelerator": "4x线程处理单元",
+  "block.mae2.16x_crafting_accelerator": "16x线程处理单元",
+  "block.mae2.64x_crafting_accelerator": "64x线程处理单元",
+  "block.mae2.256x_crafting_accelerator": "256x线程处理单元",
   "block.mae2.cloud_chamber": "半聚能石英玻璃",
   "gui.mae2.creative_tab": "Modern AE2 Additions",
   "gui.mae2.attunement.eu.item": "能存储EU的物品",

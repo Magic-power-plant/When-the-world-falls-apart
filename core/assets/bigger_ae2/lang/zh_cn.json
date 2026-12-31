@@ -1,0 +1,7 @@
+{
+  "block.bigger_ae2.4_core_crafting_accelerator": "4核线程处理单元",
+  "block.bigger_ae2.16_core_crafting_accelerator": "16核线程处理单元",
+  "block.bigger_ae2.64_core_crafting_accelerator": "64核线程处理单元",
+  "block.bigger_ae2.256_core_crafting_accelerator": "256核线程处理单元",
+  "block.bigger_ae2.1024_core_crafting_accelerator": "1024核线程处理单元"
+}

@@ -1,3 +1,13 @@
 {
-  "item.extendedae_plus.labeled_wireless_transceiver": "带标签的无线收发器"
+  "item.extendedae_plus.labeled_wireless_transceiver": "带标签的无线收发器",
+  "item.extendedae_plus.4x_crafting_accelerator": "4x线程处理单元",
+  "item.extendedae_plus.16x_crafting_accelerator": "16x线程处理单元",
+  "item.extendedae_plus.64x_crafting_accelerator": "64x线程处理单元",
+  "item.extendedae_plus.256x_crafting_accelerator": "256x线程处理单元",
+  "item.extendedae_plus.1024x_crafting_accelerator": "1024x线程处理单元",
+  "block.extendedae_plus.4x_crafting_accelerator": "4x线程处理单元",
+  "block.extendedae_plus.16x_crafting_accelerator": "16x线程处理单元",
+  "block.extendedae_plus.64x_crafting_accelerator": "64x线程处理单元",
+  "block.extendedae_plus.256x_crafting_accelerator": "256x线程处理单元",
+  "block.extendedae_plus.1024x_crafting_accelerator": "1024x线程处理单元"
 }

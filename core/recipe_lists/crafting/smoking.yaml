@@ -1,0 +1,18 @@
+# 烟熏烹饪模板（minecraft:smoking）
+# 这是 Minecraft 原版烟熏炉配方类型。
+# recipes 保持为空时不会生成配方；取消下方示例注释即可添加条目。
+# 条目键：
+#   id        可选。唯一配方 ID。
+#   input     必填。原料。
+#   output    必填。产物。
+#   time      可选。烹饪时长（tick）。
+#   xp        可选。配方经验值，可写小数。
+# 示例：
+# - id: example:cooked_food_from_smoking
+#   input: example:raw_food
+#   output: example:cooked_food
+#   time: 100
+#   xp: 0.35
+
+type: minecraft:smoking
+recipes: []

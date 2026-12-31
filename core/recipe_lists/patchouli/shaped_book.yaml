@@ -1,0 +1,19 @@
+# Patchouli 书本配方模板（patchouli:shaped_book_recipe）
+# 这是 Patchouli 提供的书本合成配方类型。
+# recipes 保持为空时不会生成配方；取消下方示例注释即可添加条目。
+# 条目键：
+#   id        可选。唯一配方 ID。
+#   book      必填。Patchouli 书本 ID。
+#   pattern   必填。最多三行三列且各行等宽的字符网格；用引号保留空格。
+#   key       必填。把 pattern 中每个非空字符映射到物品或带引号的标签。
+# 值写法：物品写 mod:item；标签写 '#mod:tag'（整个值加引号）。
+# 示例：
+# - id: example:guide_book
+#   book: example:guide_book
+#   pattern: ['PPP', 'PBP', 'PPP']
+#   key:
+#     P: minecraft:paper
+#     B: minecraft:book
+
+type: patchouli:shaped_book_recipe
+recipes: []

@@ -39,3 +39,14 @@ recipes:
     k: wtwfacore:magmatic_soil
   output: eidolon:planter
   id: wtwfacore:eidolon/worktable/planter
+- pattern: ['aba', 'cdc', 'cec']
+  reagents: 'ffff'
+  key:
+    a: divinerpg:aqua_ball
+    b: eidolon:magic_ink
+    c: divinerpg:seeping_obsidian
+    d: ars_nouveau:potion_jar
+    e: sfm:water_tank
+    f: enchanted:water_artichoke
+  output: enchanted:kettle
+  id: wtwfacore:eidolon/worktable/kettle

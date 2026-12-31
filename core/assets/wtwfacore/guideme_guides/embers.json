@@ -1,0 +1,18 @@
+{
+  "item_settings": {
+    "display_name": {
+      "text": "Embers 指南"
+    },
+    "tooltip_lines": [
+      {
+        "text": "Embers Rekindled 机器与配方",
+        "color": "gray"
+      },
+      {
+        "text": "右键打开",
+        "color": "dark_gray"
+      }
+    ]
+  },
+  "default_language": "en_us"
+}

@@ -1,0 +1,22 @@
+# Forge 条件配方模板（forge:conditional）
+# 这是 Forge 提供的条件配方包装类型。
+# recipes 保持为空时不会生成配方；取消下方示例注释即可添加条目。
+# 条目键：
+#   id         可选。唯一配方 ID。
+#   conditions 必填。Forge 原生条件数组。
+#   recipe     必填。被包装的配方对象；type 使用 RecipeFactories 的工艺名称。
+# 示例：
+# - id: example:conditional_guide_book
+#   conditions:
+#     - type: forge:mod_loaded
+#       modid: patchouli
+#   recipe:
+#     type: patchouli:shaped_book_recipe
+#     book: example:guide_book
+#     pattern: ['PPP', 'PBP', 'PPP']
+#     key:
+#       P: minecraft:paper
+#       B: minecraft:book
+
+type: forge:conditional
+recipes: []

@@ -388,6 +388,7 @@ ids:
 - eidolon:planter
 - eidolon:death_essence
 - embers:item_vacuum
+- enchanted:kettle
 outputs:
 - twilightforest:uncrafting_table
 - '#goety:chests'

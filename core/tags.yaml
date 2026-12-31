@@ -93,6 +93,9 @@ items:
 blocks:
   aether:portal_fluids: aetherworks:aether_gas_painful_block
   minecraft:block/clay: minecraft:clay
+  wtwfacore:mutandis_disabled_outputs: 
+  - enchanted:water_artichoke
+  - wtwfacore:damnation_cotton
   wtwfacore:bin:
   - wtwfacore:item_input_bin_dawnstone
   - wtwfacore:item_output_bin_dawnstone

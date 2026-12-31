@@ -54,3 +54,5 @@ ldlib/assets/mbd2/multiblock/carnage_reactor/carnage_reactor.mb
 ModPackPlan.md
 /.wtwfacore-migrations/
 /fancymenu_data/
+/wtwfacore/
+/.cache/

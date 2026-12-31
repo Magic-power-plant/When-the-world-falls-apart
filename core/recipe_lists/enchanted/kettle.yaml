@@ -1,0 +1,29 @@
+# 水壶（enchanted:kettle）
+# 文件顶层键：
+#   type          必填。工艺 ID，本文件固定为 enchanted:kettle。
+#   variants      可选。字符串列表；每个值会把条目字符串中的 {variant} 替换后生成一组配方，id 中同样可用。
+#   recipes       必填。配方条目列表，每条以 “- ” 开头。
+# 条目键：
+#   ingredients   必填。物品原料列表，1～6 项，按 ItemStack 匹配，不使用标签。
+#   result        必填。产物，可用 '2x mod:item' 数量前缀。
+#   power         可选。所需能量（至少 0），默认 0。
+#   cookingColor  必填。烹饪颜色，格式为 [红, 绿, 蓝]，每项 0～255。
+#   finalColor    必填。完成颜色，格式为 [红, 绿, 蓝]，每项 0～255。
+#   id            可选。唯一配方 ID；省略时按工艺和产物自动生成（冲突时依次追加 _2、_3），显式重复会报错。
+# 值写法：物品写 mod:item；带 NBT 写 'mod:item{...}' 或对象 {item: mod:item, nbt: '{...}'}。
+# 示例：
+# - ingredients:
+#     - minecraft:redstone
+#     - enchanted:drop_of_luck
+#     - enchanted:wool_of_bat
+#     - enchanted:tongue_of_dog
+#     - enchanted:belladonna_flower
+#     - enchanted:mandrake_root
+#   result: enchanted:redstone_soup
+#   power: 1000
+#   cookingColor: [128, 30, 23]
+#   finalColor: [222, 49, 29]
+#   id: wtwfacore:kettle/redstone_soup_example
+
+type: enchanted:kettle
+recipes: []
